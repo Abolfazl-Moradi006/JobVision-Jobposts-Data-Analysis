@@ -74,3 +74,10 @@ def field_group_first(fields):
 def n_distinct_groups(fields):
     groups = {FIELD_GROUP_MAP[f] for f in fields if f in FIELD_GROUP_MAP}
     return len(groups) if groups else float("nan")
+
+def fields_as_text(fields):
+    """All unique FieldType values joined with ' | ' (NaN if none)."""
+    if not fields:
+        return float("nan")
+    unique = list(dict.fromkeys(fields))   # remove duplicates, keep order
+    return " | ".join(unique)
