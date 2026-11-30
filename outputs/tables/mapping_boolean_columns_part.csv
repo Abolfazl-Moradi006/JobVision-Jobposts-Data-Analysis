@@ -1,0 +1,13 @@
+﻿original_column,original_value,encoded_value,method
+Jobpost_IsRemote,False,0,Boolean to 0/1
+Jobpost_IsRemote,True,1,Boolean to 0/1
+Jobpost_IsInternship,False,0,Boolean to 0/1
+Jobpost_IsInternship,True,1,Boolean to 0/1
+Jobpost_HasDisabilitySupport,False,0,Boolean to 0/1 (null kept as NaN = not stated)
+Jobpost_HasDisabilitySupport,True,1,Boolean to 0/1 (null kept as NaN = not stated)
+Jobpost_RequiredMilitaryServiceCard,False,0,Boolean to 0/1
+Jobpost_RequiredMilitaryServiceCard,True,1,Boolean to 0/1
+Jobpost_PriorityWithLocalCandidate,False,0,Boolean to 0/1
+Jobpost_PriorityWithLocalCandidate,True,1,Boolean to 0/1
+Jobpost_RequiredRelatedExperienceInThisIndustry,False,0,Boolean to 0/1
+Jobpost_RequiredRelatedExperienceInThisIndustry,True,1,Boolean to 0/1
