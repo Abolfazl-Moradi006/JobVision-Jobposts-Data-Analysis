@@ -1,3 +1,6 @@
+import numpy as np
+
+
 DEGREE_ORDER = {
     "کاردانی": 1,         # associate
     "کارشناسی": 2,        # bachelor
@@ -81,3 +84,57 @@ def fields_as_text(fields):
         return float("nan")
     unique = list(dict.fromkeys(fields))   # remove duplicates, keep order
     return " | ".join(unique)
+
+
+SKILL_NAME_FIX = {
+    "سپیدار": "Sepidar",
+    "راهکاران": "Rahkaran",
+    "همکاران سیستم": "Hamkaran System",
+    "هلو": "Holoo",
+    "تدبیر": "Tadbir",
+    "پیام گستر": "Payam Gostar",
+    "دیدار": "Didar",
+    "پیوست": "Peyvast",
+    "رایورز": "Rayvarz",
+    "ورا نگر": "Vera Negar",
+    "شایگان": "Shayegan",
+    "تدکار": "Tadkar",
+    "سرو": "Sarv",
+    "فن‌آوران (صدور بیمه‌نامه)": "Fanavaran (Insurance Issuance)",
+    "شماران سیستم": "Shomaran System",
+    "ایده آل": "Ideal",
+    "ویژن": "Vision",
+    "سپیدز": "Sepidz",
+    "سازه 90": "Sazeh 90",
+    "رایان هم افزا": "Rayan Hamafza",
+    "رافع": "Rafe",
+    "سیاق": "Siyagh",
+    "روش": "Rowsh",
+    "قیاس": "Qiyas",
+    "میزان": "Mizan",
+}
+
+def clean_skill_names(names):
+    out = [SKILL_NAME_FIX.get(n, n) for n in names]
+    return list(dict.fromkeys(out))   # keep order, drop duplicates
+
+
+SKILL_LEVEL_MAP = {
+    "مقدماتی": 1, 
+    "متوسط": 2, 
+    "پیشرفته": 3
+    }
+
+def avg_level(levels):
+    codes = [SKILL_LEVEL_MAP[l] for l in levels if l in SKILL_LEVEL_MAP]
+    return float(np.mean(codes)) if codes else np.nan   # basic, intermediate, advanced
+
+
+def english_pct(names, pcts):
+    vals = [p for n, p in zip(names, pcts) if n == "English" and p is not None]
+    return max(vals) if vals else np.nan
+
+def langs_as_text(names):
+    if not names:
+        return np.nan
+    return " | ".join(dict.fromkeys(names))     # unique, keep order

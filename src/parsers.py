@@ -1,5 +1,7 @@
 import json
 import pandas as pd
+import re
+
 
 def safe_json_loads(x):
     """Return (parsed_list, status). status is 'ok', 'missing' or 'failed'."""
@@ -43,16 +45,55 @@ def extract_education(records):
     return degrees, fields
 
 
-DEGREE_ORDER = {
-    "کاردانی": 1,         # associate
-    "کارشناسی": 2,        # bachelor
-    "کارشناسی ارشد": 3,   # master
-    "دکترا": 4,           # doctorate
-}
+def extract_software_skills(records):
+    """From a list of dicts, return (names, levels) as lists of strings.
+    Name = TitleEn, or TitleFa when TitleEn is empty. Level is the raw Persian label."""
+    if not records:
+        return [], []
+    names, levels = [], []
+    for rec in records:
+        if not isinstance(rec, dict):
+            continue
+        en = rec.get("TitleEn")
+        fa = rec.get("TitleFa")
+        if isinstance(en, str) and en.strip():
+            name = en.strip()
+        elif isinstance(fa, str) and fa.strip():
+            name = fa.strip()
+        else:
+            continue                      # no usable name, skip this record
+        lvl = rec.get("Level")
+        names.append(name)
+        levels.append(lvl.strip() if isinstance(lvl, str) and lvl.strip() else None)
+    return names, levels
 
-def encode_degrees(degrees):
-    """From a list of degree strings, return (min_level, max_level). NaN if none."""
-    codes = [DEGREE_ORDER[d] for d in degrees if d in DEGREE_ORDER]
-    if not codes:
-        return float("nan"), float("nan")
-    return min(codes), max(codes)
+
+
+
+_PERSIAN_DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
+
+def level_to_percent(level):
+    """'متوسط ۵۰٪' -> 50. Returns None if no number is found."""
+    if not isinstance(level, str):
+        return None
+    m = re.search(r"\d+", level.translate(_PERSIAN_DIGITS))
+    return int(m.group()) if m else None
+
+def extract_languages(records):
+    """Return (names, levels_pct) as aligned lists. Name = Languages_TitleEn, or Languages_TitleFa if empty."""
+    if not records:
+        return [], []
+    names, pcts = [], []
+    for rec in records:
+        if not isinstance(rec, dict):
+            continue
+        en, fa = rec.get("Languages_TitleEn"), rec.get("Languages_TitleFa")
+        if isinstance(en, str) and en.strip():
+            name = en.strip()
+        elif isinstance(fa, str) and fa.strip():
+            name = fa.strip()
+        else:
+            continue
+        names.append(name)
+        pcts.append(level_to_percent(rec.get("Level")))
+    return names, pcts
