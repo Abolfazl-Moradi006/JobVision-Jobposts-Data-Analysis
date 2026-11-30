@@ -97,3 +97,16 @@ def extract_languages(records):
         names.append(name)
         pcts.append(level_to_percent(rec.get("Level")))
     return names, pcts
+
+
+
+
+# src/parsers.py
+def split_comma_list(x):
+    """Comma-separated text -> unique stripped items, order kept. [] if missing."""
+    if x is None or (isinstance(x, float) and pd.isna(x)):
+        return []
+    s = str(x).strip()
+    if s == "" or s.lower() in {"null", "none", "nan"}:
+        return []
+    return list(dict.fromkeys(p.strip() for p in s.split(",") if p.strip()))
