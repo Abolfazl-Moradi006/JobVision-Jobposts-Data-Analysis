@@ -1,0 +1,7 @@
+﻿original_column,original_value,encoded_value,method
+Jobpost_LanguageSkills (Level),بالاتر از متوسط ۷۰٪,70,Percentage extracted from text (Persian digits converted)
+Jobpost_LanguageSkills (Level),متوسط ۵۰٪,50,Percentage extracted from text (Persian digits converted)
+Jobpost_LanguageSkills (Level),پایین تر از متوسط ۳۰٪,30,Percentage extracted from text (Persian digits converted)
+Jobpost_LanguageSkills (Level),پیشرفته ۹۰٪,90,Percentage extracted from text (Persian digits converted)
+Jobpost_LanguageSkills (Level),مقدماتی ۱۰٪,10,Percentage extracted from text (Persian digits converted)
+Jobpost_LanguageSkills (Level),در حد زبان مادری ۱۰۰٪,100,Percentage extracted from text (Persian digits converted)

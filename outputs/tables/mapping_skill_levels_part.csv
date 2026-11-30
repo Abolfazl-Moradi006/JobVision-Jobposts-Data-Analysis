@@ -1,0 +1,4 @@
+﻿original_column,original_value,english,encoded_value,method
+Jobpost_SoftwareSkills (Level),مقدماتی,Basic,1,Ordinal encoding
+Jobpost_SoftwareSkills (Level),متوسط,Intermediate,2,Ordinal encoding
+Jobpost_SoftwareSkills (Level),پیشرفته,Advanced,3,Ordinal encoding
