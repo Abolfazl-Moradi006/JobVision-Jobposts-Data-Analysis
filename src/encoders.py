@@ -138,3 +138,24 @@ def langs_as_text(names):
     if not names:
         return np.nan
     return " | ".join(dict.fromkeys(names))     # unique, keep order
+
+
+
+SIZE_ORDER = {
+    "Less than 10 employees": 1,
+    "11 - 50 employees": 2,
+    "51 - 200 employees": 3,
+    "201 - 500 employees": 4,
+    "501 - 1000 employees": 5,
+    "1001 - 5000 employees": 6,
+    "More than 5001 employees": 7,
+}
+
+
+AGE_ORDER = {
+    "0 - 4 years": 1,
+    "5 - 9 years": 2,
+    "10 - 14 years": 3,
+    "15 - 19 years": 4,
+    "more than 20 years": 5,
+}
