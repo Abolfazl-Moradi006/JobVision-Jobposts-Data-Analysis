@@ -1,0 +1,6 @@
+﻿original_column,original_value,english,encoded_value,group_3,method
+Jobpost_PreferredGender,تفاوتی ندارد,no_preference,gender_no_preference,any,One-hot (5 values) + 3-group version (any / male / female)
+Jobpost_PreferredGender,فقط آقا,male_only,gender_male_only,male,One-hot (5 values) + 3-group version (any / male / female)
+Jobpost_PreferredGender,فقط خانم,female_only,gender_female_only,female,One-hot (5 values) + 3-group version (any / male / female)
+Jobpost_PreferredGender,ترجیحاً آقا,male_preferred,gender_male_preferred,male,One-hot (5 values) + 3-group version (any / male / female)
+Jobpost_PreferredGender,ترجیحاً خانم,female_preferred,gender_female_preferred,female,One-hot (5 values) + 3-group version (any / male / female)

@@ -1,0 +1,5 @@
+﻿original_column,original_value,encoded_value,method
+Company_CompanyOwnershipTypesEn,Governmental,ownership_governmental,One-hot (full; NaN -> 'Not stated')
+Company_CompanyOwnershipTypesEn,Non - profit / NGO / Charity,ownership_non_profit_ngo_charity,One-hot (full; NaN -> 'Not stated')
+Company_CompanyOwnershipTypesEn,Not stated,ownership_not_stated,One-hot (full; NaN -> 'Not stated')
+Company_CompanyOwnershipTypesEn,Privately held,ownership_privately_held,One-hot (full; NaN -> 'Not stated')

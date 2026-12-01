@@ -1,0 +1,5 @@
+﻿original_column,original_value,encoded_value,method
+Company_ActivityTypeEn,Branch of non - Iranian company / Embassy,activity_branch_of_non_iranian_company_embassy,One-hot (full; NaN -> 'Not stated')
+Company_ActivityTypeEn,Iranian company dealing only with Iranian entities,activity_iranian_company_dealing_only_with_iranian_entities,One-hot (full; NaN -> 'Not stated')
+Company_ActivityTypeEn,Iranian company dealing with Iranian and foreign customers,activity_iranian_company_dealing_with_iranian_and_foreign_customers,One-hot (full; NaN -> 'Not stated')
+Company_ActivityTypeEn,Not stated,activity_not_stated,One-hot (full; NaN -> 'Not stated')

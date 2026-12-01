@@ -1,0 +1,5 @@
+﻿original_column,original_value,encoded_value,method
+Jobpost_WorkTypeEn,Full Time,worktype_full_time,"One-hot (full, no reference category dropped)"
+Jobpost_WorkTypeEn,Full Time Or Part Time,worktype_full_time_or_part_time,"One-hot (full, no reference category dropped)"
+Jobpost_WorkTypeEn,Part Time,worktype_part_time,"One-hot (full, no reference category dropped)"
+Jobpost_WorkTypeEn,Project - based,worktype_project_based,"One-hot (full, no reference category dropped)"

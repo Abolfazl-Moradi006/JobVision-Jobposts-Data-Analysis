@@ -1,0 +1,8 @@
+﻿column,method,reason
+Jobpost_AcademicFields (DegreeLevel),Ordinal,Degrees have a natural order (Task 1)
+Company_SizeEn,Ordinal,"Size buckets are ordered; codes give order, not distance"
+Company_AgeFromEstablishmentYear,Ordinal,Age buckets are ordered
+Jobpost_WorkTypeEn,One-hot (separate table),"Unordered, 4 values; no missing"
+Company_CompanyOwnershipTypesEn,One-hot (separate table),"Unordered, 3 values; NaN becomes 'Not stated'"
+Company_ActivityTypeEn,One-hot (separate table),"Unordered, 3 values; NaN becomes 'Not stated'"
+Jobpost_PreferredGender,One-hot (5 values) + 3-group column,Unordered; 3-group version (any/male/female) for simple comparisons
