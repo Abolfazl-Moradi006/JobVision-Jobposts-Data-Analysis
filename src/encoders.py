@@ -159,3 +159,20 @@ AGE_ORDER = {
     "15 - 19 years": 4,
     "more than 20 years": 5,
 }
+
+
+GENDER_EN = {
+    "تفاوتی ندارد": "no_preference",
+    "فقط آقا": "male_only",
+    "فقط خانم": "female_only",
+    "ترجیحاً آقا": "male_preferred",
+    "ترجیحاً خانم": "female_preferred",
+}
+
+GENDER_3_GROUP = {
+    "no_preference": "any",
+    "male_only": "male",
+    "male_preferred": "male",
+    "female_only": "female",
+    "female_preferred": "female",
+}
