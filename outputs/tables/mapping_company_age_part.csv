@@ -1,0 +1,6 @@
+﻿original_column,original_value,encoded_value,method
+Company_AgeFromEstablishmentYear,0 - 4 years,1,Ordinal encoding (1 = youngest)
+Company_AgeFromEstablishmentYear,5 - 9 years,2,Ordinal encoding (1 = youngest)
+Company_AgeFromEstablishmentYear,10 - 14 years,3,Ordinal encoding (1 = youngest)
+Company_AgeFromEstablishmentYear,15 - 19 years,4,Ordinal encoding (1 = youngest)
+Company_AgeFromEstablishmentYear,more than 20 years,5,Ordinal encoding (1 = youngest)

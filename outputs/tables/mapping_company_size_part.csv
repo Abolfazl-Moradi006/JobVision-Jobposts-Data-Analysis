@@ -1,0 +1,8 @@
+﻿original_column,original_value,encoded_value,method
+Company_SizeEn,Less than 10 employees,1,Ordinal encoding (1 = smallest)
+Company_SizeEn,11 - 50 employees,2,Ordinal encoding (1 = smallest)
+Company_SizeEn,51 - 200 employees,3,Ordinal encoding (1 = smallest)
+Company_SizeEn,201 - 500 employees,4,Ordinal encoding (1 = smallest)
+Company_SizeEn,501 - 1000 employees,5,Ordinal encoding (1 = smallest)
+Company_SizeEn,1001 - 5000 employees,6,Ordinal encoding (1 = smallest)
+Company_SizeEn,More than 5001 employees,7,Ordinal encoding (1 = smallest)
