@@ -11,3 +11,13 @@
 - [abolfazl-moradi] list groups with almost no shown salaries (9 weak job categories, threshold < 30 shown salaries) and save `outputs/tables/weak_groups.csv`
 - [abolfazl-moradi] add disclosure-rate figures by company size and industry to `outputs/figures/`
 - [abolfazl-moradi] write the reusable salary-selection-bias warning for the report and presentation
+- [abolfazl-moradi] add `src/parsers.py` (safe JSON parser, education, skill and language extraction, benefit splitting) and `src/encoders.py` (degree, size, age, skill-level and gender mappings)
+- [abolfazl-moradi] parse `Jobpost_AcademicFields` and create `edu_min_level`, `edu_max_level`, `edu_field_group` (37 field types into 10 groups), `edu_multi_group`, `n_academic_fields`, `edu_fields_all` (no parsing failures; 193,088 ads not specified, kept as missing)
+- [abolfazl-moradi] parse software and language skills, transliterate 25 Persian-only software names, and create `n_software_skills`, `avg_skill_level`, `software_skills_all`, `n_languages`, `requires_english`, `english_level`, `languages_all`
+- [abolfazl-moradi] save `skills_multihot.parquet` (97 skills in at least 500 ads) and `skills_per_ad.parquet` (for clustering) in `data/processed/`
+- [abolfazl-moradi] split benefits, secondary categories and company industries; create `n_benefits`, `has_benefits_listed`, `n_secondary_categories`, `n_company_industries`; save `benefits_multihot.parquet` (24 benefits)
+- [abolfazl-moradi] convert six boolean columns to 0/1 in place (`Jobpost_HasDisabilitySupport` keeps missing values, 95.1% missing)
+- [abolfazl-moradi] encode categorical columns: ordinal `company_size_ord` and `company_age_ord`, one-hot tables for work type, ownership, activity type and gender, 3-group `PreferredGender_3_group`; frequency encoding skipped on purpose (job category, industry and province stay as labels), method and reason saved in `encoding_methods_and_reasons.csv`
+- [abolfazl-moradi] create `avg_salary`, `salary_range_width`, `salary_range_ratio`, `salary_disclosed` (same definition as Issue 3), `experience_years`, `age_mid`, `age_range_width`; rules saved in `salary_age_rules.csv`
+- [abolfazl-moradi] merge 13 partial mapping files into `mapping_dictionary.csv` and `.json` (237 rows) with `mapping_codebook.csv`
+- [abolfazl-moradi] finish `02_feature_engineering.ipynb` and save the feature table `data/processed/jobposts_features.parquet` (364,838 rows, 76 columns: 49 base + 27 new)

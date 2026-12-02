@@ -35,9 +35,9 @@ JobVision-Jobposts-Data-Analysis/
 ├── data/
 │   ├── raw/                # original CSV (ignored by git)
 │   ├── interim/            # raw parquet and temporary files (ignored by git)
-│   └── processed/          # cleaned data saved as parquet
+│   └── processed/          # feature table, multi-hot and one-hot tables
 ├── notebooks/              # 00 to 15, the story of the analysis
-├── src/                    # reusable code: config, parsers, cleaning, plots, date tools
+├── src/                    # reusable code: config, parsers, encoders, cleaning, plots, date tools
 ├── outputs/
 │   ├── figures/
 │   └── tables/
@@ -95,8 +95,8 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 | 0 | `download_data.py` | internet or CSV in `data/raw/` | `data/interim/jobposts_raw.parquet` |
 | 1 | `00_data_inspection` | raw parquet | `data/interim/jobvision_base.parquet`, dataset findings |
 | 2 | `01_missing_values` | `jobvision_base.parquet` | missing-value table, salary-hiding tests, `outputs/tables/weak_groups.csv`, disclosure-rate figures |
-| 3 | `02_feature_engineering` | cleaned parquet | feature table, mapping dictionaries |
-| 4 | `03_income_per_hour` | feature table | `Income_Per_Hour` index |
+| 3 | `02_feature_engineering` | `data/interim/jobvision_base.parquet` | `data/processed/jobposts_features.parquet` (76 columns), 7 separate tables in `data/processed/` (see below), mapping dictionary in `outputs/tables/` |
+| 4 | `03_income_per_hour` | `data/processed/jobposts_features.parquet` | `Income_Per_Hour` index |
 | 5 | `04_distributions_relationships` | feature table | distributions, outliers, correlations |
 | 6 | `05_seasonality` | feature table | monthly and seasonal patterns |
 | 7 | `06_wage_dynamics_inflation` | feature table, price index | real-wage analysis |
@@ -120,6 +120,7 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 *To be filled in when the analysis is finished.*
 
 - Part A: Only 33.1% of ads (120,808 of 364,838) show a salary, and the rest hide it completely. Hiding is **not random**: it depends mainly on company size (disclosure falls from 43.5% for 11-50 employees to 16.6% for 1001-5000), then on job category and industry (banking 12.1% and telecom 13.6% hide most, healthcare 53.5% hides least). Salary results therefore describe only the ads that show their salary. Salaries are in millions of Toman per month.
+- Part A (features): We built 27 new columns plus 7 separate multi-hot and one-hot tables, with no parsing failures in any JSON column. About 53% of ads state no education, 46% no software skills and 64% no language requirement, and these stay missing (not 0). A bachelor's degree is the lowest accepted level in about 82% of ads that state education, Excel, Word and PowerPoint are the most requested skills, and English is 98.7% of language requirements. Full-time jobs are 87.3% of ads, and 55.7% state no gender preference (among ads with a preference, 59.4% ask for men).
 - Part B: ...
 - Part C: ...
 - Part D: ...
@@ -134,6 +135,9 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 - **Short period.** About 25 months is too short to claim long-term trends or formal seasonality.
 - **No company ID.** Employers cannot be grouped, so employer clustering is done on ad rows.
 - **Calendar mismatch.** The data uses Gregorian months, so the match with Jalali months is approximate.
+- **Missing means "not specified".** Empty education, skills, language and benefit fields stay missing, not 0, because the data cannot tell "no requirement" from "not stated". Results about them describe only the ads that state them. The disability-support column is 95% missing and should be used with care.
+- **Hand-made groupings.** The 10 field-of-study groups and the English spellings of 25 Persian-only software names were made by hand and are documented in the mapping dictionary.
+- **Ordered codes give order, not distance.** Company size and age buckets have unequal widths.
 
 ## 9. Team workflow
 
