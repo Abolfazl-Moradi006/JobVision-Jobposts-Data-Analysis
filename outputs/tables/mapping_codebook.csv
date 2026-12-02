@@ -1,0 +1,8 @@
+﻿column,how to read the code,missing values
+edu_min_level / edu_max_level,"1 associate, 2 bachelor, 3 master, 4 doctorate",NaN = education not specified
+avg_skill_level,"1 basic, 2 intermediate, 3 advanced (average over the ad's skills)",NaN = no software skills listed
+english_level,"10, 30, 50, 70, 90, 100 (percent of proficiency)",NaN = English not listed
+company_size_ord,"1 = under 10 employees ... 7 = over 5,001","Order only, not distance"
+company_age_ord,1 = 0-4 years ... 5 = more than 20 years,"Order only, not distance"
+Boolean columns,"0 = False, 1 = True",Jobpost_HasDisabilitySupport: NaN = not stated
+Multi-hot / one-hot columns,"1 = the ad has that skill / benefit / category, else 0",Ads with no value get 0 plus a flag or a 'Not stated' column

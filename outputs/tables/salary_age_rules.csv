@@ -1,0 +1,8 @@
+﻿column,formula,missing_rule,note
+avg_salary,(Jobpost_MinSalary + Jobpost_MaxSalary) / 2,NaN when the salary is hidden,"Min and max are always present or missing together (Issue 3), so no 'only one' case"
+salary_range_width,max - min,NaN when the salary is hidden,"No ad has min > max or min = max, so width >= 1"
+salary_range_ratio,max / min,NaN when the salary is hidden,"Minimum salary is at least 2, so no division by zero"
+salary_disclosed,SalaryCanBeShown and min present and max present (int8 0/1),Never missing,Same definition as Issue 3; equals the SalaryCanBeShown flag in every row
+experience_years,Jobpost_RequiredExperienceYears as int8,No missing values,Range 0 to 30; 0 is read as 'no experience required'
+age_mid,(min age + max age) / 2,"NaN unless both limits exist (108,808 ads)","A single limit is not a range midpoint; 33,971 ads (9.3%) have only one limit"
+age_range_width,max age - min age,"NaN unless both limits exist (108,808 ads)",No ad has min age > max age or min = max
