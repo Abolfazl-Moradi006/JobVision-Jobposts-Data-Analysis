@@ -1,0 +1,2135 @@
+[
+  {
+    "original_column": "Jobpost_AcademicFields (DegreeLevel)",
+    "original_value": "کاردانی",
+    "english": "Associate",
+    "encoded_value": "1",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: edu_min_level / edu_max_level",
+    "notes": "Lowest / highest accepted degree in the ad; 1 = lowest"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (DegreeLevel)",
+    "original_value": "کارشناسی",
+    "english": "Bachelor",
+    "encoded_value": "2",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: edu_min_level / edu_max_level",
+    "notes": "Lowest / highest accepted degree in the ad; 1 = lowest"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (DegreeLevel)",
+    "original_value": "کارشناسی ارشد",
+    "english": "Master",
+    "encoded_value": "3",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: edu_min_level / edu_max_level",
+    "notes": "Lowest / highest accepted degree in the ad; 1 = lowest"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (DegreeLevel)",
+    "original_value": "دکترا",
+    "english": "Doctorate",
+    "encoded_value": "4",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: edu_min_level / edu_max_level",
+    "notes": "Lowest / highest accepted degree in the ad; 1 = lowest"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مدیریت - بازرگانی - کسب و کار",
+    "english": "",
+    "encoded_value": "Management & Business",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مدیریت توریسم و هتلداری",
+    "english": "",
+    "encoded_value": "Management & Business",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مالی و حسابداری",
+    "english": "",
+    "encoded_value": "Finance & Economics",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "اقتصاد",
+    "english": "",
+    "encoded_value": "Finance & Economics",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "کامپیوتر - فناوری اطلاعات",
+    "english": "",
+    "encoded_value": "IT & Computer",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی صنایع",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی مکانیک",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی برق",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی عمران - مهندسی راه آهن",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی شیمی - پلیمر",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی مواد و متالورژی",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی نفت - مهندسی انرژی",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی معدن - زمین شناسی",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی نساجی",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی هوافضا",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی تاسیسات دریایی",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "مهندسی پزشکی",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "ایمنی- محیط زیست",
+    "english": "",
+    "encoded_value": "Engineering",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "کاردانی فنی - تکنسین",
+    "english": "",
+    "encoded_value": "Technical & Technician",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "شیمی",
+    "english": "",
+    "encoded_value": "Science",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "ریاضی و آمار",
+    "english": "",
+    "encoded_value": "Science",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "فیزیک",
+    "english": "",
+    "encoded_value": "Science",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "زیست شناسی - علوم زیستی - علوم آزمایشگاهی",
+    "english": "",
+    "encoded_value": "Science",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "بیوتکنولوژی",
+    "english": "",
+    "encoded_value": "Science",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "پزشکی - دامپزشکی - پرستاری - تغذیه",
+    "english": "",
+    "encoded_value": "Health & Medical",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "داروسازی",
+    "english": "",
+    "encoded_value": "Health & Medical",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "تربیت بدنی",
+    "english": "",
+    "encoded_value": "Health & Medical",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "علوم اجتماعی و جامعه شناسی - روانشناسی- آموزش- علوم تربیتی",
+    "english": "",
+    "encoded_value": "Social Sciences & Humanities",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "علوم سیاسی",
+    "english": "",
+    "encoded_value": "Social Sciences & Humanities",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "حقوق",
+    "english": "",
+    "encoded_value": "Social Sciences & Humanities",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "زبان و ادبیات",
+    "english": "",
+    "encoded_value": "Social Sciences & Humanities",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "فلسفه - الهیات و معارف",
+    "english": "",
+    "encoded_value": "Social Sciences & Humanities",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "تاریخ - جغرافیا - باستان شناسی",
+    "english": "",
+    "encoded_value": "Social Sciences & Humanities",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "هنر",
+    "english": "",
+    "encoded_value": "Arts, Media & Architecture",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "معماری و شهرسازی",
+    "english": "",
+    "encoded_value": "Arts, Media & Architecture",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "ارتباطات - رسانه - روابط عمومی - کتابداری",
+    "english": "",
+    "encoded_value": "Arts, Media & Architecture",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_AcademicFields (FieldType)",
+    "original_value": "صنایع غذایی - کشاورزی",
+    "english": "",
+    "encoded_value": "Agriculture & Food",
+    "method": "Manual grouping (first listed field)",
+    "stored_in": "main table: edu_field_group",
+    "notes": "Group of the first listed field of study"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "سپیدار",
+    "english": "",
+    "encoded_value": "Sepidar",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "راهکاران",
+    "english": "",
+    "encoded_value": "Rahkaran",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "همکاران سیستم",
+    "english": "",
+    "encoded_value": "Hamkaran System",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "هلو",
+    "english": "",
+    "encoded_value": "Holoo",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "تدبیر",
+    "english": "",
+    "encoded_value": "Tadbir",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "پیام گستر",
+    "english": "",
+    "encoded_value": "Payam Gostar",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "دیدار",
+    "english": "",
+    "encoded_value": "Didar",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "پیوست",
+    "english": "",
+    "encoded_value": "Peyvast",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "رایورز",
+    "english": "",
+    "encoded_value": "Rayvarz",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "ورا نگر",
+    "english": "",
+    "encoded_value": "Vera Negar",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "شایگان",
+    "english": "",
+    "encoded_value": "Shayegan",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "تدکار",
+    "english": "",
+    "encoded_value": "Tadkar",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "سرو",
+    "english": "",
+    "encoded_value": "Sarv",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "فن‌آوران (صدور بیمه‌نامه)",
+    "english": "",
+    "encoded_value": "Fanavaran (Insurance Issuance)",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "شماران سیستم",
+    "english": "",
+    "encoded_value": "Shomaran System",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "ایده آل",
+    "english": "",
+    "encoded_value": "Ideal",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "ویژن",
+    "english": "",
+    "encoded_value": "Vision",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "سپیدز",
+    "english": "",
+    "encoded_value": "Sepidz",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "سازه 90",
+    "english": "",
+    "encoded_value": "Sazeh 90",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "رایان هم افزا",
+    "english": "",
+    "encoded_value": "Rayan Hamafza",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "رافع",
+    "english": "",
+    "encoded_value": "Rafe",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "سیاق",
+    "english": "",
+    "encoded_value": "Siyagh",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "روش",
+    "english": "",
+    "encoded_value": "Rowsh",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "قیاس",
+    "english": "",
+    "encoded_value": "Qiyas",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleFa fallback)",
+    "original_value": "میزان",
+    "english": "",
+    "encoded_value": "Mizan",
+    "method": "Manual transliteration to English",
+    "stored_in": "skills_multihot.parquet / skills_per_ad.parquet",
+    "notes": "Persian-only software name transliterated to English"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (Level)",
+    "original_value": "مقدماتی",
+    "english": "Basic",
+    "encoded_value": "1",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: avg_skill_level",
+    "notes": "Average per ad; 1 = basic, 3 = advanced"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (Level)",
+    "original_value": "متوسط",
+    "english": "Intermediate",
+    "encoded_value": "2",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: avg_skill_level",
+    "notes": "Average per ad; 1 = basic, 3 = advanced"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (Level)",
+    "original_value": "پیشرفته",
+    "english": "Advanced",
+    "encoded_value": "3",
+    "method": "Ordinal encoding",
+    "stored_in": "main table: avg_skill_level",
+    "notes": "Average per ad; 1 = basic, 3 = advanced"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Excel",
+    "english": "",
+    "encoded_value": "skill_microsoft_excel",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Word",
+    "english": "",
+    "encoded_value": "skill_microsoft_word",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Powerpoint",
+    "english": "",
+    "encoded_value": "skill_microsoft_powerpoint",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Outlook",
+    "english": "",
+    "encoded_value": "skill_microsoft_outlook",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Adobe Photoshop",
+    "english": "",
+    "encoded_value": "skill_adobe_photoshop",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Sepidar",
+    "english": "",
+    "encoded_value": "skill_sepidar",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Access",
+    "english": "",
+    "encoded_value": "skill_microsoft_access",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Rahkaran",
+    "english": "",
+    "encoded_value": "skill_rahkaran",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Project",
+    "english": "",
+    "encoded_value": "skill_microsoft_project",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "AutoCad",
+    "english": "",
+    "encoded_value": "skill_autocad",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Hamkaran System",
+    "english": "",
+    "encoded_value": "skill_hamkaran_system",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Visio",
+    "english": "",
+    "encoded_value": "skill_microsoft_visio",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Adobe Illustrator",
+    "english": "",
+    "encoded_value": "skill_adobe_illustrator",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Wordpress",
+    "english": "",
+    "encoded_value": "skill_wordpress",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Sql Server",
+    "english": "",
+    "encoded_value": "skill_sql_server",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Html & CSS",
+    "english": "",
+    "encoded_value": "skill_html_css",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "GIT",
+    "english": "",
+    "encoded_value": "skill_git",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "JavaScript",
+    "english": "",
+    "encoded_value": "skill_javascript",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Adobe Premiere",
+    "english": "",
+    "encoded_value": "skill_adobe_premiere",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Network+",
+    "english": "",
+    "encoded_value": "skill_networkplus",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Solidworks",
+    "english": "",
+    "encoded_value": "skill_solidworks",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "After Effects",
+    "english": "",
+    "encoded_value": "skill_after_effects",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Google Analytics",
+    "english": "",
+    "encoded_value": "skill_google_analytics",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "C#",
+    "english": "",
+    "encoded_value": "skill_csharp",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Google Search Console",
+    "english": "",
+    "encoded_value": "skill_google_search_console",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Rest API",
+    "english": "",
+    "encoded_value": "skill_rest_api",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Linux",
+    "english": "",
+    "encoded_value": "skill_linux",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Dynamics",
+    "english": "",
+    "encoded_value": "skill_microsoft_dynamics",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Python",
+    "english": "",
+    "encoded_value": "skill_python",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Catia",
+    "english": "",
+    "encoded_value": "skill_catia",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Holoo",
+    "english": "",
+    "encoded_value": "skill_holoo",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Adobe Indesign",
+    "english": "",
+    "encoded_value": "skill_adobe_indesign",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "CCNA",
+    "english": "",
+    "encoded_value": "skill_ccna",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Corel Draw",
+    "english": "",
+    "encoded_value": "skill_corel_draw",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "PowerBI",
+    "english": "",
+    "encoded_value": "skill_powerbi",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": ".Net Core / .Net",
+    "english": "",
+    "encoded_value": "skill_net_core_net",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "MySql",
+    "english": "",
+    "encoded_value": "skill_mysql",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "PHP",
+    "english": "",
+    "encoded_value": "skill_php",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Google Tag Manager",
+    "english": "",
+    "encoded_value": "skill_google_tag_manager",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "ASP.Net",
+    "english": "",
+    "encoded_value": "skill_asp_net",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "React",
+    "english": "",
+    "encoded_value": "skill_react",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Windows Server",
+    "english": "",
+    "encoded_value": "skill_windows_server",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Java",
+    "english": "",
+    "encoded_value": "skill_java",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Altium Designer",
+    "english": "",
+    "encoded_value": "skill_altium_designer",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Primavera",
+    "english": "",
+    "encoded_value": "skill_primavera",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Server Virtualization (ESX,VMware and …)",
+    "english": "",
+    "encoded_value": "skill_server_virtualization_esx_vmware_and",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Tadbir",
+    "english": "",
+    "encoded_value": "skill_tadbir",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Autocad Civil 3D",
+    "english": "",
+    "encoded_value": "skill_autocad_civil_3d",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "JQuery",
+    "english": "",
+    "encoded_value": "skill_jquery",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "T-Sql",
+    "english": "",
+    "encoded_value": "skill_t_sql",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "C++",
+    "english": "",
+    "encoded_value": "skill_cplusplus",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "3D Studio Max",
+    "english": "",
+    "encoded_value": "skill_3d_studio_max",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Figma",
+    "english": "",
+    "encoded_value": "skill_figma",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Revit",
+    "english": "",
+    "encoded_value": "skill_revit",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Active Directory",
+    "english": "",
+    "encoded_value": "skill_active_directory",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Docker",
+    "english": "",
+    "encoded_value": "skill_docker",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft One Note",
+    "english": "",
+    "encoded_value": "skill_microsoft_one_note",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Jira",
+    "english": "",
+    "encoded_value": "skill_jira",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Mikrotik",
+    "english": "",
+    "encoded_value": "skill_mikrotik",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "SAP",
+    "english": "",
+    "encoded_value": "skill_sap",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "CCNP",
+    "english": "",
+    "encoded_value": "skill_ccnp",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "TypeScript",
+    "english": "",
+    "encoded_value": "skill_typescript",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Switching",
+    "english": "",
+    "encoded_value": "skill_switching",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Angular",
+    "english": "",
+    "encoded_value": "skill_angular",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "MathType",
+    "english": "",
+    "encoded_value": "skill_mathtype",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "DNS Settings",
+    "english": "",
+    "encoded_value": "skill_dns_settings",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Payam Gostar",
+    "english": "",
+    "encoded_value": "skill_payam_gostar",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Node.js",
+    "english": "",
+    "encoded_value": "skill_node_js",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Laravel",
+    "english": "",
+    "encoded_value": "skill_laravel",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Routing",
+    "english": "",
+    "encoded_value": "skill_routing",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "C",
+    "english": "",
+    "encoded_value": "skill_c",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Didar",
+    "english": "",
+    "encoded_value": "skill_didar",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "MATLAB",
+    "english": "",
+    "encoded_value": "skill_matlab",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "DHCP",
+    "english": "",
+    "encoded_value": "skill_dhcp",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Peyvast",
+    "english": "",
+    "encoded_value": "skill_peyvast",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "MCSA",
+    "english": "",
+    "encoded_value": "skill_mcsa",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Adobe XD",
+    "english": "",
+    "encoded_value": "skill_adobe_xd",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Zabbix",
+    "english": "",
+    "encoded_value": "skill_zabbix",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Rayvarz",
+    "english": "",
+    "encoded_value": "skill_rayvarz",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "MongoDB",
+    "english": "",
+    "encoded_value": "skill_mongodb",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Firewall",
+    "english": "",
+    "encoded_value": "skill_firewall",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "SPSS",
+    "english": "",
+    "encoded_value": "skill_spss",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "VoIP",
+    "english": "",
+    "encoded_value": "skill_voip",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Oracle Database",
+    "english": "",
+    "encoded_value": "skill_oracle_database",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Vera Negar",
+    "english": "",
+    "encoded_value": "skill_vera_negar",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "PostgreSql",
+    "english": "",
+    "encoded_value": "skill_postgresql",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Gitlab",
+    "english": "",
+    "encoded_value": "skill_gitlab",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Eplan",
+    "english": "",
+    "encoded_value": "skill_eplan",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Django",
+    "english": "",
+    "encoded_value": "skill_django",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Autocad electrical",
+    "english": "",
+    "encoded_value": "skill_autocad_electrical",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Microsoft Visual Studio",
+    "english": "",
+    "encoded_value": "skill_microsoft_visual_studio",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Entity Framework",
+    "english": "",
+    "encoded_value": "skill_entity_framework",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Next.js",
+    "english": "",
+    "encoded_value": "skill_next_js",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "VueJS",
+    "english": "",
+    "encoded_value": "skill_vuejs",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Vray",
+    "english": "",
+    "encoded_value": "skill_vray",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Keyword Planner",
+    "english": "",
+    "encoded_value": "skill_keyword_planner",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_SoftwareSkills (TitleEn)",
+    "original_value": "Security+",
+    "english": "",
+    "encoded_value": "skill_securityplus",
+    "method": "Multi-hot (0/1), skills in at least 500 ads",
+    "stored_in": "data/processed/skills_multihot.parquet",
+    "notes": "Skills in at least 500 ads"
+  },
+  {
+    "original_column": "Jobpost_LanguageSkills (Level)",
+    "original_value": "بالاتر از متوسط ۷۰٪",
+    "english": "",
+    "encoded_value": "70",
+    "method": "Percentage extracted from text (Persian digits converted)",
+    "stored_in": "main table: english_level",
+    "notes": "Percentage taken from the level text"
+  },
+  {
+    "original_column": "Jobpost_LanguageSkills (Level)",
+    "original_value": "متوسط ۵۰٪",
+    "english": "",
+    "encoded_value": "50",
+    "method": "Percentage extracted from text (Persian digits converted)",
+    "stored_in": "main table: english_level",
+    "notes": "Percentage taken from the level text"
+  },
+  {
+    "original_column": "Jobpost_LanguageSkills (Level)",
+    "original_value": "پایین تر از متوسط ۳۰٪",
+    "english": "",
+    "encoded_value": "30",
+    "method": "Percentage extracted from text (Persian digits converted)",
+    "stored_in": "main table: english_level",
+    "notes": "Percentage taken from the level text"
+  },
+  {
+    "original_column": "Jobpost_LanguageSkills (Level)",
+    "original_value": "پیشرفته ۹۰٪",
+    "english": "",
+    "encoded_value": "90",
+    "method": "Percentage extracted from text (Persian digits converted)",
+    "stored_in": "main table: english_level",
+    "notes": "Percentage taken from the level text"
+  },
+  {
+    "original_column": "Jobpost_LanguageSkills (Level)",
+    "original_value": "مقدماتی ۱۰٪",
+    "english": "",
+    "encoded_value": "10",
+    "method": "Percentage extracted from text (Persian digits converted)",
+    "stored_in": "main table: english_level",
+    "notes": "Percentage taken from the level text"
+  },
+  {
+    "original_column": "Jobpost_LanguageSkills (Level)",
+    "original_value": "در حد زبان مادری ۱۰۰٪",
+    "english": "",
+    "encoded_value": "100",
+    "method": "Percentage extracted from text (Persian digits converted)",
+    "stored_in": "main table: english_level",
+    "notes": "Percentage taken from the level text"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Health insurance",
+    "english": "",
+    "encoded_value": "benefit_health_insurance",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Bonus",
+    "english": "",
+    "encoded_value": "benefit_bonus",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Occasional packages and gifts",
+    "english": "",
+    "encoded_value": "benefit_occasional_packages_and_gifts",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Loan",
+    "english": "",
+    "encoded_value": "benefit_loan",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Lunch",
+    "english": "",
+    "encoded_value": "benefit_lunch",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Commision",
+    "english": "",
+    "encoded_value": "benefit_commision",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Transportation",
+    "english": "",
+    "encoded_value": "benefit_transportation",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Learning stipends",
+    "english": "",
+    "encoded_value": "benefit_learning_stipends",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Breakfast",
+    "english": "",
+    "encoded_value": "benefit_breakfast",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Flexible working hours",
+    "english": "",
+    "encoded_value": "benefit_flexible_working_hours",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Purchasing coupon",
+    "english": "",
+    "encoded_value": "benefit_purchasing_coupon",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "In-house Medical doctor",
+    "english": "",
+    "encoded_value": "benefit_in_house_medical_doctor",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Snacks",
+    "english": "",
+    "encoded_value": "benefit_snacks",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Parking space",
+    "english": "",
+    "encoded_value": "benefit_parking_space",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Gym facilities",
+    "english": "",
+    "encoded_value": "benefit_gym_facilities",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Recreational and tourism facilities",
+    "english": "",
+    "encoded_value": "benefit_recreational_and_tourism_facilities",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Resting space",
+    "english": "",
+    "encoded_value": "benefit_resting_space",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Military Service Option",
+    "english": "",
+    "encoded_value": "benefit_military_service_option",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Game room",
+    "english": "",
+    "encoded_value": "benefit_game_room",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Coffee shop",
+    "english": "",
+    "encoded_value": "benefit_coffee_shop",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Library",
+    "english": "",
+    "encoded_value": "benefit_library",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Recreational accommodation",
+    "english": "",
+    "encoded_value": "benefit_recreational_accommodation",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Employee stock ownership",
+    "english": "",
+    "encoded_value": "benefit_employee_stock_ownership",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_BenefitEn",
+    "original_value": "Housing",
+    "english": "",
+    "encoded_value": "benefit_housing",
+    "method": "Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",
+    "stored_in": "data/processed/benefits_multihot.parquet",
+    "notes": "All 24 benefits; source spelling kept"
+  },
+  {
+    "original_column": "Jobpost_IsRemote",
+    "original_value": "False",
+    "english": "",
+    "encoded_value": "0",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_IsRemote",
+    "original_value": "True",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_IsInternship",
+    "original_value": "False",
+    "english": "",
+    "encoded_value": "0",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_IsInternship",
+    "original_value": "True",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_HasDisabilitySupport",
+    "original_value": "False",
+    "english": "",
+    "encoded_value": "0",
+    "method": "Boolean to 0/1 (null kept as NaN = not stated)",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_HasDisabilitySupport",
+    "original_value": "True",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Boolean to 0/1 (null kept as NaN = not stated)",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_RequiredMilitaryServiceCard",
+    "original_value": "False",
+    "english": "",
+    "encoded_value": "0",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_RequiredMilitaryServiceCard",
+    "original_value": "True",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_PriorityWithLocalCandidate",
+    "original_value": "False",
+    "english": "",
+    "encoded_value": "0",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_PriorityWithLocalCandidate",
+    "original_value": "True",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_RequiredRelatedExperienceInThisIndustry",
+    "original_value": "False",
+    "english": "",
+    "encoded_value": "0",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Jobpost_RequiredRelatedExperienceInThisIndustry",
+    "original_value": "True",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Boolean to 0/1",
+    "stored_in": "main table (same column name, converted in place)",
+    "notes": "False = 0, True = 1"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "Less than 10 employees",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "11 - 50 employees",
+    "english": "",
+    "encoded_value": "2",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "51 - 200 employees",
+    "english": "",
+    "encoded_value": "3",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "201 - 500 employees",
+    "english": "",
+    "encoded_value": "4",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "501 - 1000 employees",
+    "english": "",
+    "encoded_value": "5",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "1001 - 5000 employees",
+    "english": "",
+    "encoded_value": "6",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_SizeEn",
+    "original_value": "More than 5001 employees",
+    "english": "",
+    "encoded_value": "7",
+    "method": "Ordinal encoding (1 = smallest)",
+    "stored_in": "main table: company_size_ord",
+    "notes": "1 = smallest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_AgeFromEstablishmentYear",
+    "original_value": "0 - 4 years",
+    "english": "",
+    "encoded_value": "1",
+    "method": "Ordinal encoding (1 = youngest)",
+    "stored_in": "main table: company_age_ord",
+    "notes": "1 = youngest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_AgeFromEstablishmentYear",
+    "original_value": "5 - 9 years",
+    "english": "",
+    "encoded_value": "2",
+    "method": "Ordinal encoding (1 = youngest)",
+    "stored_in": "main table: company_age_ord",
+    "notes": "1 = youngest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_AgeFromEstablishmentYear",
+    "original_value": "10 - 14 years",
+    "english": "",
+    "encoded_value": "3",
+    "method": "Ordinal encoding (1 = youngest)",
+    "stored_in": "main table: company_age_ord",
+    "notes": "1 = youngest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_AgeFromEstablishmentYear",
+    "original_value": "15 - 19 years",
+    "english": "",
+    "encoded_value": "4",
+    "method": "Ordinal encoding (1 = youngest)",
+    "stored_in": "main table: company_age_ord",
+    "notes": "1 = youngest; codes give order, not distance"
+  },
+  {
+    "original_column": "Company_AgeFromEstablishmentYear",
+    "original_value": "more than 20 years",
+    "english": "",
+    "encoded_value": "5",
+    "method": "Ordinal encoding (1 = youngest)",
+    "stored_in": "main table: company_age_ord",
+    "notes": "1 = youngest; codes give order, not distance"
+  },
+  {
+    "original_column": "Jobpost_WorkTypeEn",
+    "original_value": "Full Time",
+    "english": "",
+    "encoded_value": "worktype_full_time",
+    "method": "One-hot (full, no reference category dropped)",
+    "stored_in": "data/processed/onehot_worktype.parquet",
+    "notes": "Full one-hot"
+  },
+  {
+    "original_column": "Jobpost_WorkTypeEn",
+    "original_value": "Full Time Or Part Time",
+    "english": "",
+    "encoded_value": "worktype_full_time_or_part_time",
+    "method": "One-hot (full, no reference category dropped)",
+    "stored_in": "data/processed/onehot_worktype.parquet",
+    "notes": "Full one-hot"
+  },
+  {
+    "original_column": "Jobpost_WorkTypeEn",
+    "original_value": "Part Time",
+    "english": "",
+    "encoded_value": "worktype_part_time",
+    "method": "One-hot (full, no reference category dropped)",
+    "stored_in": "data/processed/onehot_worktype.parquet",
+    "notes": "Full one-hot"
+  },
+  {
+    "original_column": "Jobpost_WorkTypeEn",
+    "original_value": "Project - based",
+    "english": "",
+    "encoded_value": "worktype_project_based",
+    "method": "One-hot (full, no reference category dropped)",
+    "stored_in": "data/processed/onehot_worktype.parquet",
+    "notes": "Full one-hot"
+  },
+  {
+    "original_column": "Company_CompanyOwnershipTypesEn",
+    "original_value": "Governmental",
+    "english": "",
+    "encoded_value": "ownership_governmental",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_ownership.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_CompanyOwnershipTypesEn",
+    "original_value": "Non - profit / NGO / Charity",
+    "english": "",
+    "encoded_value": "ownership_non_profit_ngo_charity",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_ownership.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_CompanyOwnershipTypesEn",
+    "original_value": "Not stated",
+    "english": "",
+    "encoded_value": "ownership_not_stated",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_ownership.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_CompanyOwnershipTypesEn",
+    "original_value": "Privately held",
+    "english": "",
+    "encoded_value": "ownership_privately_held",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_ownership.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_ActivityTypeEn",
+    "original_value": "Branch of non - Iranian company / Embassy",
+    "english": "",
+    "encoded_value": "activity_branch_of_non_iranian_company_embassy",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_activity.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_ActivityTypeEn",
+    "original_value": "Iranian company dealing only with Iranian entities",
+    "english": "",
+    "encoded_value": "activity_iranian_company_dealing_only_with_iranian_entities",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_activity.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_ActivityTypeEn",
+    "original_value": "Iranian company dealing with Iranian and foreign customers",
+    "english": "",
+    "encoded_value": "activity_iranian_company_dealing_with_iranian_and_foreign_customers",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_activity.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Company_ActivityTypeEn",
+    "original_value": "Not stated",
+    "english": "",
+    "encoded_value": "activity_not_stated",
+    "method": "One-hot (full; NaN -> 'Not stated')",
+    "stored_in": "data/processed/onehot_activity.parquet",
+    "notes": "Full one-hot; missing = 'Not stated'"
+  },
+  {
+    "original_column": "Jobpost_PreferredGender",
+    "original_value": "تفاوتی ندارد",
+    "english": "no_preference",
+    "encoded_value": "gender_no_preference",
+    "method": "One-hot (5 values) + 3-group version (any / male / female)",
+    "stored_in": "data/processed/onehot_gender.parquet",
+    "notes": "3-group version in main table (PreferredGender_3_group): any"
+  },
+  {
+    "original_column": "Jobpost_PreferredGender",
+    "original_value": "فقط آقا",
+    "english": "male_only",
+    "encoded_value": "gender_male_only",
+    "method": "One-hot (5 values) + 3-group version (any / male / female)",
+    "stored_in": "data/processed/onehot_gender.parquet",
+    "notes": "3-group version in main table (PreferredGender_3_group): male"
+  },
+  {
+    "original_column": "Jobpost_PreferredGender",
+    "original_value": "فقط خانم",
+    "english": "female_only",
+    "encoded_value": "gender_female_only",
+    "method": "One-hot (5 values) + 3-group version (any / male / female)",
+    "stored_in": "data/processed/onehot_gender.parquet",
+    "notes": "3-group version in main table (PreferredGender_3_group): female"
+  },
+  {
+    "original_column": "Jobpost_PreferredGender",
+    "original_value": "ترجیحاً آقا",
+    "english": "male_preferred",
+    "encoded_value": "gender_male_preferred",
+    "method": "One-hot (5 values) + 3-group version (any / male / female)",
+    "stored_in": "data/processed/onehot_gender.parquet",
+    "notes": "3-group version in main table (PreferredGender_3_group): male"
+  },
+  {
+    "original_column": "Jobpost_PreferredGender",
+    "original_value": "ترجیحاً خانم",
+    "english": "female_preferred",
+    "encoded_value": "gender_female_preferred",
+    "method": "One-hot (5 values) + 3-group version (any / male / female)",
+    "stored_in": "data/processed/onehot_gender.parquet",
+    "notes": "3-group version in main table (PreferredGender_3_group): female"
+  }
+]

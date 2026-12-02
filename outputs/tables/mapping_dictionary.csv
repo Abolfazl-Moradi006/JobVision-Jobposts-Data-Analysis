@@ -1,0 +1,238 @@
+﻿original_column,original_value,english,encoded_value,method,stored_in,notes
+Jobpost_AcademicFields (DegreeLevel),کاردانی,Associate,1,Ordinal encoding,main table: edu_min_level / edu_max_level,Lowest / highest accepted degree in the ad; 1 = lowest
+Jobpost_AcademicFields (DegreeLevel),کارشناسی,Bachelor,2,Ordinal encoding,main table: edu_min_level / edu_max_level,Lowest / highest accepted degree in the ad; 1 = lowest
+Jobpost_AcademicFields (DegreeLevel),کارشناسی ارشد,Master,3,Ordinal encoding,main table: edu_min_level / edu_max_level,Lowest / highest accepted degree in the ad; 1 = lowest
+Jobpost_AcademicFields (DegreeLevel),دکترا,Doctorate,4,Ordinal encoding,main table: edu_min_level / edu_max_level,Lowest / highest accepted degree in the ad; 1 = lowest
+Jobpost_AcademicFields (FieldType),مدیریت - بازرگانی - کسب و کار,,Management & Business,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مدیریت توریسم و هتلداری,,Management & Business,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مالی و حسابداری,,Finance & Economics,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),اقتصاد,,Finance & Economics,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),کامپیوتر - فناوری اطلاعات,,IT & Computer,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی صنایع,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی مکانیک,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی برق,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی عمران - مهندسی راه آهن,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی شیمی - پلیمر,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی مواد و متالورژی,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی نفت - مهندسی انرژی,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی معدن - زمین شناسی,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی نساجی,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی هوافضا,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی تاسیسات دریایی,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),مهندسی پزشکی,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),ایمنی- محیط زیست,,Engineering,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),کاردانی فنی - تکنسین,,Technical & Technician,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),شیمی,,Science,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),ریاضی و آمار,,Science,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),فیزیک,,Science,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),زیست شناسی - علوم زیستی - علوم آزمایشگاهی,,Science,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),بیوتکنولوژی,,Science,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),پزشکی - دامپزشکی - پرستاری - تغذیه,,Health & Medical,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),داروسازی,,Health & Medical,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),تربیت بدنی,,Health & Medical,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),علوم اجتماعی و جامعه شناسی - روانشناسی- آموزش- علوم تربیتی,,Social Sciences & Humanities,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),علوم سیاسی,,Social Sciences & Humanities,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),حقوق,,Social Sciences & Humanities,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),زبان و ادبیات,,Social Sciences & Humanities,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),فلسفه - الهیات و معارف,,Social Sciences & Humanities,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),تاریخ - جغرافیا - باستان شناسی,,Social Sciences & Humanities,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),هنر,,"Arts, Media & Architecture",Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),معماری و شهرسازی,,"Arts, Media & Architecture",Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),ارتباطات - رسانه - روابط عمومی - کتابداری,,"Arts, Media & Architecture",Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_AcademicFields (FieldType),صنایع غذایی - کشاورزی,,Agriculture & Food,Manual grouping (first listed field),main table: edu_field_group,Group of the first listed field of study
+Jobpost_SoftwareSkills (TitleFa fallback),سپیدار,,Sepidar,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),راهکاران,,Rahkaran,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),همکاران سیستم,,Hamkaran System,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),هلو,,Holoo,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),تدبیر,,Tadbir,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),پیام گستر,,Payam Gostar,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),دیدار,,Didar,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),پیوست,,Peyvast,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),رایورز,,Rayvarz,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),ورا نگر,,Vera Negar,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),شایگان,,Shayegan,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),تدکار,,Tadkar,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),سرو,,Sarv,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),فن‌آوران (صدور بیمه‌نامه),,Fanavaran (Insurance Issuance),Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),شماران سیستم,,Shomaran System,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),ایده آل,,Ideal,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),ویژن,,Vision,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),سپیدز,,Sepidz,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),سازه 90,,Sazeh 90,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),رایان هم افزا,,Rayan Hamafza,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),رافع,,Rafe,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),سیاق,,Siyagh,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),روش,,Rowsh,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),قیاس,,Qiyas,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (TitleFa fallback),میزان,,Mizan,Manual transliteration to English,skills_multihot.parquet / skills_per_ad.parquet,Persian-only software name transliterated to English
+Jobpost_SoftwareSkills (Level),مقدماتی,Basic,1,Ordinal encoding,main table: avg_skill_level,"Average per ad; 1 = basic, 3 = advanced"
+Jobpost_SoftwareSkills (Level),متوسط,Intermediate,2,Ordinal encoding,main table: avg_skill_level,"Average per ad; 1 = basic, 3 = advanced"
+Jobpost_SoftwareSkills (Level),پیشرفته,Advanced,3,Ordinal encoding,main table: avg_skill_level,"Average per ad; 1 = basic, 3 = advanced"
+Jobpost_SoftwareSkills (TitleEn),Microsoft Excel,,skill_microsoft_excel,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Word,,skill_microsoft_word,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Powerpoint,,skill_microsoft_powerpoint,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Outlook,,skill_microsoft_outlook,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Adobe Photoshop,,skill_adobe_photoshop,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Sepidar,,skill_sepidar,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Access,,skill_microsoft_access,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Rahkaran,,skill_rahkaran,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Project,,skill_microsoft_project,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),AutoCad,,skill_autocad,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Hamkaran System,,skill_hamkaran_system,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Visio,,skill_microsoft_visio,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Adobe Illustrator,,skill_adobe_illustrator,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Wordpress,,skill_wordpress,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Sql Server,,skill_sql_server,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Html & CSS,,skill_html_css,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),GIT,,skill_git,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),JavaScript,,skill_javascript,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Adobe Premiere,,skill_adobe_premiere,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Network+,,skill_networkplus,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Solidworks,,skill_solidworks,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),After Effects,,skill_after_effects,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Google Analytics,,skill_google_analytics,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),C#,,skill_csharp,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Google Search Console,,skill_google_search_console,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Rest API,,skill_rest_api,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Linux,,skill_linux,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Dynamics,,skill_microsoft_dynamics,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Python,,skill_python,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Catia,,skill_catia,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Holoo,,skill_holoo,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Adobe Indesign,,skill_adobe_indesign,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),CCNA,,skill_ccna,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Corel Draw,,skill_corel_draw,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),PowerBI,,skill_powerbi,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),.Net Core / .Net,,skill_net_core_net,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),MySql,,skill_mysql,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),PHP,,skill_php,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Google Tag Manager,,skill_google_tag_manager,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),ASP.Net,,skill_asp_net,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),React,,skill_react,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Windows Server,,skill_windows_server,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Java,,skill_java,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Altium Designer,,skill_altium_designer,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Primavera,,skill_primavera,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),"Server Virtualization (ESX,VMware and …)",,skill_server_virtualization_esx_vmware_and,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Tadbir,,skill_tadbir,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Autocad Civil 3D,,skill_autocad_civil_3d,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),JQuery,,skill_jquery,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),T-Sql,,skill_t_sql,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),C++,,skill_cplusplus,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),3D Studio Max,,skill_3d_studio_max,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Figma,,skill_figma,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Revit,,skill_revit,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Active Directory,,skill_active_directory,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Docker,,skill_docker,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft One Note,,skill_microsoft_one_note,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Jira,,skill_jira,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Mikrotik,,skill_mikrotik,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),SAP,,skill_sap,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),CCNP,,skill_ccnp,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),TypeScript,,skill_typescript,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Switching,,skill_switching,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Angular,,skill_angular,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),MathType,,skill_mathtype,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),DNS Settings,,skill_dns_settings,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Payam Gostar,,skill_payam_gostar,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Node.js,,skill_node_js,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Laravel,,skill_laravel,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Routing,,skill_routing,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),C,,skill_c,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Didar,,skill_didar,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),MATLAB,,skill_matlab,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),DHCP,,skill_dhcp,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Peyvast,,skill_peyvast,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),MCSA,,skill_mcsa,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Adobe XD,,skill_adobe_xd,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Zabbix,,skill_zabbix,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Rayvarz,,skill_rayvarz,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),MongoDB,,skill_mongodb,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Firewall,,skill_firewall,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),SPSS,,skill_spss,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),VoIP,,skill_voip,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Oracle Database,,skill_oracle_database,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Vera Negar,,skill_vera_negar,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),PostgreSql,,skill_postgresql,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Gitlab,,skill_gitlab,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Eplan,,skill_eplan,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Django,,skill_django,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Autocad electrical,,skill_autocad_electrical,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Microsoft Visual Studio,,skill_microsoft_visual_studio,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Entity Framework,,skill_entity_framework,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Next.js,,skill_next_js,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),VueJS,,skill_vuejs,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Vray,,skill_vray,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Keyword Planner,,skill_keyword_planner,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_SoftwareSkills (TitleEn),Security+,,skill_securityplus,"Multi-hot (0/1), skills in at least 500 ads",data/processed/skills_multihot.parquet,Skills in at least 500 ads
+Jobpost_LanguageSkills (Level),بالاتر از متوسط ۷۰٪,,70,Percentage extracted from text (Persian digits converted),main table: english_level,Percentage taken from the level text
+Jobpost_LanguageSkills (Level),متوسط ۵۰٪,,50,Percentage extracted from text (Persian digits converted),main table: english_level,Percentage taken from the level text
+Jobpost_LanguageSkills (Level),پایین تر از متوسط ۳۰٪,,30,Percentage extracted from text (Persian digits converted),main table: english_level,Percentage taken from the level text
+Jobpost_LanguageSkills (Level),پیشرفته ۹۰٪,,90,Percentage extracted from text (Persian digits converted),main table: english_level,Percentage taken from the level text
+Jobpost_LanguageSkills (Level),مقدماتی ۱۰٪,,10,Percentage extracted from text (Persian digits converted),main table: english_level,Percentage taken from the level text
+Jobpost_LanguageSkills (Level),در حد زبان مادری ۱۰۰٪,,100,Percentage extracted from text (Persian digits converted),main table: english_level,Percentage taken from the level text
+Jobpost_BenefitEn,Health insurance,,benefit_health_insurance,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Bonus,,benefit_bonus,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Occasional packages and gifts,,benefit_occasional_packages_and_gifts,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Loan,,benefit_loan,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Lunch,,benefit_lunch,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Commision,,benefit_commision,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Transportation,,benefit_transportation,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Learning stipends,,benefit_learning_stipends,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Breakfast,,benefit_breakfast,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Flexible working hours,,benefit_flexible_working_hours,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Purchasing coupon,,benefit_purchasing_coupon,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,In-house Medical doctor,,benefit_in_house_medical_doctor,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Snacks,,benefit_snacks,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Parking space,,benefit_parking_space,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Gym facilities,,benefit_gym_facilities,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Recreational and tourism facilities,,benefit_recreational_and_tourism_facilities,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Resting space,,benefit_resting_space,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Military Service Option,,benefit_military_service_option,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Game room,,benefit_game_room,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Coffee shop,,benefit_coffee_shop,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Library,,benefit_library,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Recreational accommodation,,benefit_recreational_accommodation,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Employee stock ownership,,benefit_employee_stock_ownership,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_BenefitEn,Housing,,benefit_housing,"Multi-hot (0/1), all 24 benefits (each in at least 3,800 ads)",data/processed/benefits_multihot.parquet,All 24 benefits; source spelling kept
+Jobpost_IsRemote,False,,0,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_IsRemote,True,,1,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_IsInternship,False,,0,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_IsInternship,True,,1,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_HasDisabilitySupport,False,,0,Boolean to 0/1 (null kept as NaN = not stated),"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_HasDisabilitySupport,True,,1,Boolean to 0/1 (null kept as NaN = not stated),"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_RequiredMilitaryServiceCard,False,,0,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_RequiredMilitaryServiceCard,True,,1,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_PriorityWithLocalCandidate,False,,0,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_PriorityWithLocalCandidate,True,,1,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_RequiredRelatedExperienceInThisIndustry,False,,0,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Jobpost_RequiredRelatedExperienceInThisIndustry,True,,1,Boolean to 0/1,"main table (same column name, converted in place)","False = 0, True = 1"
+Company_SizeEn,Less than 10 employees,,1,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_SizeEn,11 - 50 employees,,2,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_SizeEn,51 - 200 employees,,3,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_SizeEn,201 - 500 employees,,4,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_SizeEn,501 - 1000 employees,,5,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_SizeEn,1001 - 5000 employees,,6,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_SizeEn,More than 5001 employees,,7,Ordinal encoding (1 = smallest),main table: company_size_ord,"1 = smallest; codes give order, not distance"
+Company_AgeFromEstablishmentYear,0 - 4 years,,1,Ordinal encoding (1 = youngest),main table: company_age_ord,"1 = youngest; codes give order, not distance"
+Company_AgeFromEstablishmentYear,5 - 9 years,,2,Ordinal encoding (1 = youngest),main table: company_age_ord,"1 = youngest; codes give order, not distance"
+Company_AgeFromEstablishmentYear,10 - 14 years,,3,Ordinal encoding (1 = youngest),main table: company_age_ord,"1 = youngest; codes give order, not distance"
+Company_AgeFromEstablishmentYear,15 - 19 years,,4,Ordinal encoding (1 = youngest),main table: company_age_ord,"1 = youngest; codes give order, not distance"
+Company_AgeFromEstablishmentYear,more than 20 years,,5,Ordinal encoding (1 = youngest),main table: company_age_ord,"1 = youngest; codes give order, not distance"
+Jobpost_WorkTypeEn,Full Time,,worktype_full_time,"One-hot (full, no reference category dropped)",data/processed/onehot_worktype.parquet,Full one-hot
+Jobpost_WorkTypeEn,Full Time Or Part Time,,worktype_full_time_or_part_time,"One-hot (full, no reference category dropped)",data/processed/onehot_worktype.parquet,Full one-hot
+Jobpost_WorkTypeEn,Part Time,,worktype_part_time,"One-hot (full, no reference category dropped)",data/processed/onehot_worktype.parquet,Full one-hot
+Jobpost_WorkTypeEn,Project - based,,worktype_project_based,"One-hot (full, no reference category dropped)",data/processed/onehot_worktype.parquet,Full one-hot
+Company_CompanyOwnershipTypesEn,Governmental,,ownership_governmental,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_ownership.parquet,Full one-hot; missing = 'Not stated'
+Company_CompanyOwnershipTypesEn,Non - profit / NGO / Charity,,ownership_non_profit_ngo_charity,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_ownership.parquet,Full one-hot; missing = 'Not stated'
+Company_CompanyOwnershipTypesEn,Not stated,,ownership_not_stated,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_ownership.parquet,Full one-hot; missing = 'Not stated'
+Company_CompanyOwnershipTypesEn,Privately held,,ownership_privately_held,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_ownership.parquet,Full one-hot; missing = 'Not stated'
+Company_ActivityTypeEn,Branch of non - Iranian company / Embassy,,activity_branch_of_non_iranian_company_embassy,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_activity.parquet,Full one-hot; missing = 'Not stated'
+Company_ActivityTypeEn,Iranian company dealing only with Iranian entities,,activity_iranian_company_dealing_only_with_iranian_entities,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_activity.parquet,Full one-hot; missing = 'Not stated'
+Company_ActivityTypeEn,Iranian company dealing with Iranian and foreign customers,,activity_iranian_company_dealing_with_iranian_and_foreign_customers,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_activity.parquet,Full one-hot; missing = 'Not stated'
+Company_ActivityTypeEn,Not stated,,activity_not_stated,One-hot (full; NaN -> 'Not stated'),data/processed/onehot_activity.parquet,Full one-hot; missing = 'Not stated'
+Jobpost_PreferredGender,تفاوتی ندارد,no_preference,gender_no_preference,One-hot (5 values) + 3-group version (any / male / female),data/processed/onehot_gender.parquet,3-group version in main table (PreferredGender_3_group): any
+Jobpost_PreferredGender,فقط آقا,male_only,gender_male_only,One-hot (5 values) + 3-group version (any / male / female),data/processed/onehot_gender.parquet,3-group version in main table (PreferredGender_3_group): male
+Jobpost_PreferredGender,فقط خانم,female_only,gender_female_only,One-hot (5 values) + 3-group version (any / male / female),data/processed/onehot_gender.parquet,3-group version in main table (PreferredGender_3_group): female
+Jobpost_PreferredGender,ترجیحاً آقا,male_preferred,gender_male_preferred,One-hot (5 values) + 3-group version (any / male / female),data/processed/onehot_gender.parquet,3-group version in main table (PreferredGender_3_group): male
+Jobpost_PreferredGender,ترجیحاً خانم,female_preferred,gender_female_preferred,One-hot (5 values) + 3-group version (any / male / female),data/processed/onehot_gender.parquet,3-group version in main table (PreferredGender_3_group): female
