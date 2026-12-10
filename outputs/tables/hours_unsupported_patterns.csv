@@ -1,0 +1,16 @@
+﻿pattern,why_not_handled,result
+همه روزه / هر روز (every day) used as a day list,Ambiguous: can mean 7 days or 'all working days'.,days unknown -> weekly missing
+"A bare number of hours: 'ساعت کاری 8 ساعت', '44 ساعت'","Could be daily, weekly or monthly.",ignored
+"Words only: 'قابل توافق', 'منعطف', 'طبق قرارداد', 'تمام وقت', 'پاره وقت'",No hours are stated.,failed (all missing)
+Flexible start/end: '8 تا 9 ورود، 16 تا 17 خروج',Two ranges that are not a work shift.,overlap/split rules may misread -> check examples
+Every other week: 'پنجشنبه ها یک در میان',Weekly total depends on the alternation.,weekly missing
+"Work/rest cycles: '14 روز کار 14 روز استراحت', '24 ساعت کار 48 ساعت استراحت'",Needs a cycle model.,"rotating = 1, hours missing"
+"24-hour duty / on-call: 'کشیک', '24 ساعته', 'شبانه روزی'",No clock range.,missing
+"Shift lists with different lengths, a normal day mixed with a shift text",Alternatives of different length.,daily/weekly missing
+"Day abbreviations: 'ش تا چ', 'ش-ی'",Not recognized as days.,days unknown
+"Dates and Jalali months: 'از اول مهر', 'روزهای زوج'",Not a weekly pattern.,ignored
+"Seasonal / holiday rules: 'تابستان ها 7 تا 14', 'ایام تعطیل'",Different hours in different periods.,first clear range may be used -> check examples
+Hours written as 8.5 (decimal) in a range: '8.5 تا 17',Dot with one digit is not read as a time.,range ignored
+'12 صبح',12 AM is unclear (noon or midnight).,range invalid
+"Per-employee schedules: 'بر اساس برنامه کارفرما', 'طبق شیفت بندی'",No hours.,"rotating may be 1, hours missing"
+Texts longer than 3000 characters,Cut after 3000 characters.,only the start is read

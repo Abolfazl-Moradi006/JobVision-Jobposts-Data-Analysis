@@ -1,0 +1,15 @@
+﻿round,column,rows,accuracy_%,wrong_value,false_fill,missed,hand_has_value,precision_%
+round1,work_days_per_week,200,100.0,0,0,0,163,100.0
+round1,daily_hours,200,100.0,0,0,0,144,100.0
+round1,weekly_hours,200,100.0,0,0,0,129,100.0
+round1,has_night_shift,200,100.0,0,0,0,143,100.0
+round1,has_thursday_off,200,100.0,0,0,0,158,100.0
+round1,has_thursday_half_day,200,100.0,0,0,0,139,100.0
+round1,has_rotating_shift,200,100.0,0,0,0,146,100.0
+round2,work_days_per_week,100,100.0,0,0,0,86,100.0
+round2,daily_hours,100,100.0,0,0,0,69,100.0
+round2,weekly_hours,100,100.0,0,0,0,63,100.0
+round2,has_night_shift,100,100.0,0,0,0,70,100.0
+round2,has_thursday_off,100,100.0,0,0,0,85,100.0
+round2,has_thursday_half_day,100,100.0,0,0,0,77,100.0
+round2,has_rotating_shift,100,100.0,0,0,0,71,100.0

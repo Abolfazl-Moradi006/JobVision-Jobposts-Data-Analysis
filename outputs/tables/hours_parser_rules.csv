@@ -1,0 +1,24 @@
+﻿rule,what_the_parser_does,example
+"Missing, not a guess","If the text has no clear hours, the value is missing.",قابل توافق -> all missing
+Cleaning,"Persian/Arabic digits to English, half-space to space, placeholders ('-', 'null') = empty text.",۸ الی ۱۷ -> 8 الی 17
+Day range,'A تا B' / 'الی' / 'لغایت' = all days from A to B; may wrap around the week end.,شنبه تا چهارشنبه = 5 days
+Day list,Days joined by و or comma are added up.,شنبه، یکشنبه و دوشنبه = 3 days
+Except / off,'به جز X' = all days but X. 'X تعطیل' = X is not worked.,پنجشنبه ها تعطیل -> Thursday off
+All week,'تمام روزهای هفته' / '7 روز هفته' = 7 days. 'همه روزه' and 'هر روز' are NOT used (ambiguous).,
+N days a week,"'N روز در هفته' gives the count only, not which days.",5 روز در هفته
+Clock range,"8 الی 17, 8-17, 8:30 تا 17:30, 8 و نیم, 8 صبح تا 5 بعدازظهر, number words after 'ساعت'.",
+Not a clock range,"A range followed by a unit (ساعت, سال, درصد, میلیون, نفر ...) or after سن/حقوق/پورسانت is a quantity.",8 تا 12 ساعت; سن 20 تا 30 سال
+End before start,start >= 17: crosses midnight. start and end <= 12 without clock word: end is afternoon. Else invalid.,22 تا 6 = 8 h; 8 تا 5 = 9 h; 14 تا 6 = invalid
+Split shift,Several ranges for the same days are added.,8 تا 12 و 14 تا 18 = 8 h
+Alternatives,"Shifts named with شیفت, or joined by یا, are alternatives: use the length if equal (within 0.5 h) else missing.",شیفت صبح 8-16 و شیفت عصر 16-24 = 8 h
+Overlap,Overlapping ranges for the same days = conflict -> daily hours missing.,8-17 و 9-18
+Lunch / break,"Only a WRITTEN break length is subtracted, only from days of 6 h or more.",8 تا 17 با یک ساعت استراحت = 8 h; ناهار رایگان = no change
+Weekly hours,Sum of the hours of every working day. Missing if any day has unknown hours.,Sat-Wed 8-17 = 45 h
+Explicit counts,'هفته ای N ساعت' / 'N ساعت در هفته' / monthly / daily counts are used only if the structure gives nothing; if they disagree by > 5 % -> missing.,
+Monthly hours,main = weekly x 4.33; alt = 22 x daily; a written monthly count fills both.,
+Thursday half day,Own written hours are used. 'نیم روز' / 'تا ظهر' = 0.5 x a normal day. 'تا ساعت 13' uses the normal start. Half day counts as 1 day in work_days_per_week.,Sat-Wed 8-17 + Thu 8-13 = 50 h
+Every other week,'یک در میان' / 'در میان' on a day -> weekly hours missing.,
+Night shift,"Night words, or >= 3 h of the range in 22:00-06:00. Negated phrases (بدون شیفت شب) do not count.",16 تا 24 = not night; 18 تا 2 = night
+Rotating shift,"Two or more shift names, rotation words, 'N روز کار M روز استراحت', or 'شیفت' alone. 'شیفت ثابت' and one shift are not rotating.",
+Flags 0 vs missing,A flag is 0 only when clock hours or a shift name are known and show nothing; otherwise missing.,
+Status,parsed = weekly obtained; partly_parsed = something read but no weekly; failed = nothing read; empty_text = no text.,
