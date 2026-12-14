@@ -1,0 +1,48 @@
+round,RowNumber,text,field,manual_value,parser_value,abs_diff,category,hours_parse_status,hours_suspicious,manual_notes
+round2,45860,Saturday till Wednesday,work_days_per_week,5.0,2.0,3.0,general_parser_mismatch,partly_parsed,,
+round2,85536,8:30 الی 17:30 پنجشنبه ها تا ساعت 13:30,work_days_per_week,6.0,1.0,5.0,general_parser_mismatch,parsed,,
+round2,99238,شنبه تا چهارشنبه 8تا 17:15 (پنج شنبه در صورت نیاز اضافه کار محسوب میشود),work_days_per_week,5.0,6.0,1.0,general_parser_mismatch,partly_parsed,,optional Thu overtime if needed
+round2,151194,شنبه تا چهارشنبه 8:30الی 17، پنجشنبه 8:30 الی 12:30 یک هفته درمیان,work_days_per_week,5.5,6.0,0.5,alternating_thursday,partly_parsed,,alternating Thu 4h: 42.5h / 46.5h (avg 44.5h)
+round2,153035,شنبه تا چهارشنبه 8:30 تا17:30 و پنج شنبه یک هفته درمیان 8:30 تا 13,work_days_per_week,5.5,6.0,0.5,alternating_thursday,partly_parsed,,alternating Thu 4.5h: 45h / 49.5h (avg 47.25h)
+round2,168003,تمام هفته ساعت 8 تا 16,work_days_per_week,7.0,,,missed_parse,partly_parsed,,all week (7 days)
+round2,179198,Saturday- Wednesday 7:45 to 16:30 - Thursdays 7:45 to 13:30,work_days_per_week,6.0,5.0,1.0,general_parser_mismatch,partly_parsed,,
+round2,325480,44 ساعت در هفته - پنجشنبه ها تعطیل,work_days_per_week,5.0,,,missed_parse,parsed,,Thu off -> 5 days/wk implied (8.8h/day)
+round2,354259,Sat. to Wed. 08:00 to 17:00,work_days_per_week,5.0,,,missed_parse,partly_parsed,,
+round2,20869,شنبه تا چهارشنبه-17-8/15,daily_hours,8.75,15.25,6.5,reversed_time_range,parsed,,
+round2,112020,5 روز هفته - 8:30 ساعت روزانه,daily_hours,8.5,,,missed_parse,partly_parsed,,which 5 days unspecified
+round2,120251,5 روز در هفته روزی 8 ساعت / 8 - 17 شنبه تا چهارشنبه,daily_hours,8.0,9.0,1.0,break_subtraction_convention,parsed,,8-17 span (9h) but explicitly 8h/day (1h break)
+round2,156444,شنبه تا سه شنبه - 8:00 الی 17:00 و روزهای چهارشنبه 8:00 الی 16:00,daily_hours,8.8,9.0,0.2,general_parser_mismatch,parsed,,Sat-Tue 9h; Wed 8h (avg 8.8h)
+round2,179198,Saturday- Wednesday 7:45 to 16:30 - Thursdays 7:45 to 13:30,daily_hours,8.75,,,missed_parse,partly_parsed,,
+round2,255513,شنبه تا چهارشنبه 7:30 تا 19:30 بصورت شیفت های چرخشی,daily_hours,,12.0,,false_positive_parse,parsed,,operating window 7:30-19:30 (12h) in rotating shifts; per-shift duration unspecified
+round2,267604,شنبه الی سه شنبه 8 الی 17 - چهارشنبه 8 الی 16,daily_hours,8.8,9.0,0.2,general_parser_mismatch,parsed,,Sat-Tue 9h; Wed 8h (avg 8.8h)
+round2,274942,شنبه تا پنجشنبه:9:00 الی19:00,daily_hours,10.0,,,missed_parse,partly_parsed,,
+round2,313784,8 ساعت,daily_hours,8.0,,,missed_parse,failed,,work days unspecified
+round2,325480,44 ساعت در هفته - پنجشنبه ها تعطیل,daily_hours,8.8,,,missed_parse,parsed,,Thu off -> 5 days/wk implied (8.8h/day)
+round2,833,مطابق با قانون کار,weekly_hours,44.0,,,labor_law_convention,failed,,Iranian labor law standard (44h/wk)
+round2,20869,شنبه تا چهارشنبه-17-8/15,weekly_hours,43.75,76.25,32.5,reversed_time_range,parsed,,
+round2,59805,مطابق قوانین کار,weekly_hours,44.0,,,labor_law_convention,failed,,Iranian labor law standard (44h/wk)
+round2,81343,شنبه الی پنجشنبه - ساعت مطابق قانون وزارت کار,weekly_hours,44.0,,,labor_law_convention,partly_parsed,,Iranian labor law standard (44h/wk)
+round2,85536,8:30 الی 17:30 پنجشنبه ها تا ساعت 13:30,weekly_hours,50.0,9.0,41.0,general_parser_mismatch,parsed,,
+round2,99238,شنبه تا چهارشنبه 8تا 17:15 (پنج شنبه در صورت نیاز اضافه کار محسوب میشود),weekly_hours,46.25,,,missed_parse,partly_parsed,,optional Thu overtime if needed
+round2,112020,5 روز هفته - 8:30 ساعت روزانه,weekly_hours,42.5,,,missed_parse,partly_parsed,,which 5 days unspecified
+round2,120251,5 روز در هفته روزی 8 ساعت / 8 - 17 شنبه تا چهارشنبه,weekly_hours,40.0,45.0,5.0,break_subtraction_convention,parsed,,8-17 span (9h) but explicitly 8h/day (1h break)
+round2,146322,شنبه تا چهارشنبه از ساعت 8 الی 17 پنجشنبه تا 13 با یک ساعت استراحت روزانه,weekly_hours,44.0,45.0,1.0,break_subtraction_convention,parsed,,8-17 minus 1h break=8h; Thu 8-13 minus 1h=4h (45h/wk if no Thu break)
+round2,151194,شنبه تا چهارشنبه 8:30الی 17، پنجشنبه 8:30 الی 12:30 یک هفته درمیان,weekly_hours,44.5,,,alternating_thursday,partly_parsed,,alternating Thu 4h: 42.5h / 46.5h (avg 44.5h)
+round2,153035,شنبه تا چهارشنبه 8:30 تا17:30 و پنج شنبه یک هفته درمیان 8:30 تا 13,weekly_hours,47.25,,,alternating_thursday,partly_parsed,,alternating Thu 4.5h: 45h / 49.5h (avg 47.25h)
+round2,168003,تمام هفته ساعت 8 تا 16,weekly_hours,56.0,,,missed_parse,partly_parsed,,all week (7 days)
+round2,179198,Saturday- Wednesday 7:45 to 16:30 - Thursdays 7:45 to 13:30,weekly_hours,49.5,,,missed_parse,partly_parsed,,
+round2,180121,شنبه تا چهارشنبه 9 تا 16، پنج شنبه تا ظهر,weekly_hours,,38.5,,ambiguous_or_unparseable,parsed,,Thu until noon (end time ~12:00-13:00 unspecified)
+round2,219919,طبق قانون کار,weekly_hours,44.0,,,labor_law_convention,failed,,Iranian labor law standard (44h/wk)
+round2,255513,شنبه تا چهارشنبه 7:30 تا 19:30 بصورت شیفت های چرخشی,weekly_hours,,60.0,,false_positive_parse,parsed,,operating window 7:30-19:30 (12h) in rotating shifts; per-shift duration unspecified
+round2,274942,شنبه تا پنجشنبه:9:00 الی19:00,weekly_hours,60.0,,,missed_parse,partly_parsed,,
+round2,354259,Sat. to Wed. 08:00 to 17:00,weekly_hours,45.0,,,missed_parse,partly_parsed,,
+round2,20869,شنبه تا چهارشنبه-17-8/15,has_night_shift,0,1,1,reversed_time_range,parsed,,
+round2,99238,شنبه تا چهارشنبه 8تا 17:15 (پنج شنبه در صورت نیاز اضافه کار محسوب میشود),has_thursday_off,1,0,1,general_parser_mismatch,partly_parsed,,optional Thu overtime if needed
+round2,179198,Saturday- Wednesday 7:45 to 16:30 - Thursdays 7:45 to 13:30,has_thursday_off,0,1,1,general_parser_mismatch,partly_parsed,,
+round2,354259,Sat. to Wed. 08:00 to 17:00,has_thursday_off,1,0,1,general_parser_mismatch,partly_parsed,,
+round2,55143,روزهای کاری از شنبه الی چهارشنبه و پنجشنبه ها نیمه وقت می باشد,has_thursday_half_day,1,0,1,general_parser_mismatch,partly_parsed,,hours unspecified; Thu half-day
+round2,85536,8:30 الی 17:30 پنجشنبه ها تا ساعت 13:30,has_thursday_half_day,1,0,1,general_parser_mismatch,parsed,,
+round2,151194,شنبه تا چهارشنبه 8:30الی 17، پنجشنبه 8:30 الی 12:30 یک هفته درمیان,has_thursday_half_day,1,0,1,alternating_thursday,partly_parsed,,alternating Thu 4h: 42.5h / 46.5h (avg 44.5h)
+round2,153035,شنبه تا چهارشنبه 8:30 تا17:30 و پنج شنبه یک هفته درمیان 8:30 تا 13,has_thursday_half_day,1,0,1,alternating_thursday,partly_parsed,,alternating Thu 4.5h: 45h / 49.5h (avg 47.25h)
+round2,179198,Saturday- Wednesday 7:45 to 16:30 - Thursdays 7:45 to 13:30,has_thursday_half_day,1,0,1,general_parser_mismatch,partly_parsed,,
+round2,252971,شنبه تا پنجشنبه پنجشنبه ها 3 ساعت,has_thursday_half_day,1,0,1,general_parser_mismatch,partly_parsed,,Thu 3h; Sat-Wed hours unspecified

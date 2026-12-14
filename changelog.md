@@ -21,3 +21,7 @@
 - [abolfazl-moradi] create `avg_salary`, `salary_range_width`, `salary_range_ratio`, `salary_disclosed` (same definition as Issue 3), `experience_years`, `age_mid`, `age_range_width`; rules saved in `salary_age_rules.csv`
 - [abolfazl-moradi] merge 13 partial mapping files into `mapping_dictionary.csv` and `.json` (237 rows) with `mapping_codebook.csv`
 - [abolfazl-moradi] finish `02_feature_engineering.ipynb` and save the feature table `data/processed/jobposts_features.parquet` (364,838 rows, 76 columns: 49 base + 27 new)
+- [Shirkavand] write the working-hours parser rules in simple words (`docs/Working_Hours_Parser.md`, top of `src/working_hours.py`): day ranges and lists, clock formats, split shifts, written breaks only, half-day Thursday, midnight crossing, night and rotating shift, and when to return a missing value
+- [Shirkavand] add `src/working_hours.py` (`parse_working_hours`, never raises) and `src/hours_tools.py` (apply to a table, `hours_suspicious` flag, text-pattern study, blind manual-validation sheets and scoring, parse-success report)
+- [Shirkavand] add unit tests in `tests/` (hand-computed cases, invariants, random-text crash test)
+- [Shirkavand] add `notebooks/02b_working_hours_parser.ipynb` and the rules, column and unsupported-pattern tables `hours_parser_rules.csv`, `hours_new_columns.csv`, `hours_unsupported_patterns.csv`

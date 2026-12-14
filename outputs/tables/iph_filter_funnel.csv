@@ -1,0 +1,5 @@
+﻿step,rows,pct_of_all_%,pct_of_prev_%
+1. All job posts,364838,100.0,100.0
+2. Salary disclosed (avg_salary present),120808,33.11,33.11
+3. + Monthly hours parsed (weekly x 4.33),76757,21.04,63.54
+4. + Hours not suspicious (hours_suspicious == 0),76657,21.01,99.87

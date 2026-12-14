@@ -1324,18 +1324,18 @@
   },
   {
     "original_column": "Jobpost_SoftwareSkills (TitleEn)",
-    "original_value": "Rayvarz",
+    "original_value": "MongoDB",
     "english": "",
-    "encoded_value": "skill_rayvarz",
+    "encoded_value": "skill_mongodb",
     "method": "Multi-hot (0/1), skills in at least 500 ads",
     "stored_in": "data/processed/skills_multihot.parquet",
     "notes": "Skills in at least 500 ads"
   },
   {
     "original_column": "Jobpost_SoftwareSkills (TitleEn)",
-    "original_value": "MongoDB",
+    "original_value": "Rayvarz",
     "english": "",
-    "encoded_value": "skill_mongodb",
+    "encoded_value": "skill_rayvarz",
     "method": "Multi-hot (0/1), skills in at least 500 ads",
     "stored_in": "data/processed/skills_multihot.parquet",
     "notes": "Skills in at least 500 ads"

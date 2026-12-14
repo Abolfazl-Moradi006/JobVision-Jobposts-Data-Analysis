@@ -1,0 +1,37 @@
+round,RowNumber,text,field,manual_value,parser_value,abs_diff,category,hours_parse_status,hours_suspicious,manual_notes
+round1,318,شنبه تاچهارشنبه 8-17,work_days_per_week,5.0,1.0,4.0,general_parser_mismatch,parsed,,
+round1,41674,شنبه تا چهترشنبه 8:00 الی 17:30,work_days_per_week,5.0,1.0,4.0,typo_persian_day,parsed,,typo چهترشنبه=چهارشنبه
+round1,62859,هر روز,work_days_per_week,7.0,,,missed_parse,failed,,every day (hours unspecified)
+round1,105396,همه روزه,work_days_per_week,7.0,,,missed_parse,failed,,every day (hours unspecified)
+round1,148016,شنبه تا چهارشنبه 8:30 تا 16:30 پنچ شنبه 8:30 تا 12:30,work_days_per_week,6.0,5.0,1.0,typo_persian_day,parsed,,typo پنچ شنبه=پنجشنبه
+round1,164084,از شنبه تا پنچ شنبه,work_days_per_week,6.0,1.0,5.0,typo_persian_day,partly_parsed,,typo پنچ شنبه=پنجشنبه
+round1,37358,Saturday to Tuesday: 8:00 a.m.- 17:00 p.m. Wednesday: 8:00 a.m. - 16:00 p.m.,daily_hours,8.8,9.0,0.2,general_parser_mismatch,parsed,,Sat-Tue 9h; Wed 8h (avg 8.8h)
+round1,37974,شنبه تا چهارشنبه 17:30 - 8:00,daily_hours,9.5,14.5,5.0,reversed_time_range,parsed,,
+round1,78377,شنبه تا پنج شنبه - 8 ساعت,daily_hours,8.0,,,missed_parse,partly_parsed,,
+round1,118453,شنبه تا چهارشنبه ساعت :8:00 الی 17:30,daily_hours,9.5,,,missed_parse,partly_parsed,,
+round1,138288,Saturday-Wednesday (4:30 PM - 1:30 AM),daily_hours,9.0,,,overnight_or_ampm_shift,partly_parsed,,4:30 PM to 1:30 AM
+round1,149706,شنبه تا چهارشنبه :8:00 تا 16:00 و پنجشنبه 9:00 تا :13:00,daily_hours,8.0,,,missed_parse,partly_parsed,,Thu 9:00-13:00 (4h)
+round1,176910,5 روز در هفته در قالب شیفتهای 8 ساعتی/ دو شب در هفته شبکاری,daily_hours,8.0,,,overnight_or_ampm_shift,partly_parsed,,2 night shifts/wk; which 5 days unspecified
+round1,187851,10 ساعت کاری به صورت شناور,daily_hours,10.0,,,missed_parse,failed,,flexible timing; work days unspecified
+round1,318,شنبه تاچهارشنبه 8-17,weekly_hours,45.0,9.0,36.0,general_parser_mismatch,parsed,,
+round1,37974,شنبه تا چهارشنبه 17:30 - 8:00,weekly_hours,47.5,72.5,25.0,reversed_time_range,parsed,,
+round1,41674,شنبه تا چهترشنبه 8:00 الی 17:30,weekly_hours,47.5,9.5,38.0,typo_persian_day,parsed,,typo چهترشنبه=چهارشنبه
+round1,78377,شنبه تا پنج شنبه - 8 ساعت,weekly_hours,48.0,,,missed_parse,partly_parsed,,
+round1,105795,شنبه تا چهارشنبه 7:30 تا 16 - پنج شنبه 7:30 تا 11:30 (7:30 تا8 شناور),weekly_hours,46.5,,,missed_parse,partly_parsed,,flex start 7:30-8:00
+round1,118453,شنبه تا چهارشنبه ساعت :8:00 الی 17:30,weekly_hours,47.5,,,missed_parse,partly_parsed,,
+round1,138288,Saturday-Wednesday (4:30 PM - 1:30 AM),weekly_hours,45.0,,,overnight_or_ampm_shift,partly_parsed,,4:30 PM to 1:30 AM
+round1,144519,شنبه تا چهارشنبه 8 الی 16:30 و پنجشنبه الی 13:30,weekly_hours,48.0,,,missed_parse,partly_parsed,,
+round1,148016,شنبه تا چهارشنبه 8:30 تا 16:30 پنچ شنبه 8:30 تا 12:30,weekly_hours,44.0,36.0,8.0,typo_persian_day,parsed,,typo پنچ شنبه=پنجشنبه
+round1,149706,شنبه تا چهارشنبه :8:00 تا 16:00 و پنجشنبه 9:00 تا :13:00,weekly_hours,44.0,,,missed_parse,partly_parsed,,Thu 9:00-13:00 (4h)
+round1,152940,طبق وزارت کار,weekly_hours,44.0,,,labor_law_convention,failed,,Iranian labor law standard (44h/wk)
+round1,176910,5 روز در هفته در قالب شیفتهای 8 ساعتی/ دو شب در هفته شبکاری,weekly_hours,40.0,,,overnight_or_ampm_shift,partly_parsed,,2 night shifts/wk; which 5 days unspecified
+round1,37974,شنبه تا چهارشنبه 17:30 - 8:00,has_night_shift,0.0,1,1,reversed_time_range,parsed,,
+round1,138288,Saturday-Wednesday (4:30 PM - 1:30 AM),has_night_shift,1.0,0,1,overnight_or_ampm_shift,partly_parsed,,4:30 PM to 1:30 AM
+round1,148016,شنبه تا چهارشنبه 8:30 تا 16:30 پنچ شنبه 8:30 تا 12:30,has_thursday_off,0.0,1,1,typo_persian_day,parsed,,typo پنچ شنبه=پنجشنبه
+round1,164084,از شنبه تا پنچ شنبه,has_thursday_off,0.0,1,1,typo_persian_day,partly_parsed,,typo پنچ شنبه=پنجشنبه
+round1,1803,شنبه تا پنجشنبه8تا 16 - پنجشنبه پاره وقت,has_thursday_half_day,1.0,0,1,ambiguous_or_unparseable,partly_parsed,,Thu part-time (exact Thu hours unspecified)
+round1,105795,شنبه تا چهارشنبه 7:30 تا 16 - پنج شنبه 7:30 تا 11:30 (7:30 تا8 شناور),has_thursday_half_day,1.0,0,1,general_parser_mismatch,partly_parsed,,flex start 7:30-8:00
+round1,144519,شنبه تا چهارشنبه 8 الی 16:30 و پنجشنبه الی 13:30,has_thursday_half_day,1.0,0,1,general_parser_mismatch,partly_parsed,,
+round1,148016,شنبه تا چهارشنبه 8:30 تا 16:30 پنچ شنبه 8:30 تا 12:30,has_thursday_half_day,1.0,0,1,typo_persian_day,parsed,,typo پنچ شنبه=پنجشنبه
+round1,149706,شنبه تا چهارشنبه :8:00 تا 16:00 و پنجشنبه 9:00 تا :13:00,has_thursday_half_day,1.0,0,1,general_parser_mismatch,partly_parsed,,Thu 9:00-13:00 (4h)
+round1,176910,5 روز در هفته در قالب شیفتهای 8 ساعتی/ دو شب در هفته شبکاری,has_rotating_shift,1.0,0,1,overnight_or_ampm_shift,partly_parsed,,2 night shifts/wk; which 5 days unspecified

@@ -1,0 +1,12 @@
+﻿column,dtype,meaning,missing_when
+work_days_per_week,Int8,Number of days with any work (1-7). A half-day Thursday counts as 1 day.,"Missing when the days are not written. If the text only says 'N days a week', N is used (Thursday stays unknown)."
+daily_hours,float,Hours of a normal (full) working day; written lunch break subtracted; split shifts added.,"Missing when no clock range or daily count is readable, or the ranges conflict."
+weekly_hours,float,Sum of the hours of every working day (= days x daily when all days are equal).,Missing when days or the hours of any day are unknown (no guess).
+monthly_hours,float,Main method: weekly_hours x 4.33.,Missing whenever weekly_hours is missing.
+monthly_hours_alt,float,Second method for the sensitivity check: 22 x daily_hours.,Missing when daily_hours is missing. Exists for ads that give hours but no days.
+has_night_shift,Int8,"1 = night-shift words, or >= 3 h of the range inside 22:00-06:00. 0 = hours or a shift are known and show no night work.",Missing when no clock hours or shift name is readable.
+has_thursday_off,Int8,"1 = Thursday is not a working day, 0 = it is.",Missing when the working days are unknown.
+has_thursday_half_day,Int8,1 = Thursday is worked with <= 75% of a normal day (or written 'نیم روز' / 'تا ظهر').,Missing when Thursday hours are unknown or the days are unknown. 0 when Thursday is off.
+has_rotating_shift,Int8,"1 = two or more different shifts named, or rotation words (شیفتی, در گردش, ...). 0 = hours or a shift are known and fixed.",Missing when no clock hours or shift name is readable.
+hours_parse_status,string,parsed | partly_parsed | failed | empty_text.,Never missing.
+hours_suspicious,int8,"1 = weekly < 5 or > 100, or daily > 16. Rows are flagged, not deleted.",Never missing; 0 also for rows without hours.
