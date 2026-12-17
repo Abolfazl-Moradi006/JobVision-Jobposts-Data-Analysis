@@ -1,0 +1,14 @@
+variable,VIF,set,n_rows,verdict
+Jobpost_MinSalary,inf,A1 salary family,120808,perfect overlap
+Jobpost_MaxSalary,inf,A1 salary family,120808,perfect overlap
+avg_salary,inf,A1 salary family,120808,perfect overlap
+Jobpost_MinSalary,144.94,A2 salary family without average,120808,problem (>10)
+Jobpost_MaxSalary,144.94,A2 salary family without average,120808,problem (>10)
+Jobpost_RequiredMinAge,inf,A3 age family,83941,perfect overlap
+Jobpost_RequiredMaxAge,inf,A3 age family,83941,perfect overlap
+age_mid,inf,A3 age family,83941,perfect overlap
+age_range_width,inf,A3 age family,83941,perfect overlap
+Jobpost_RequiredMinAge,1.08,A4 age family without mid and width,83941,ok
+Jobpost_RequiredMaxAge,1.08,A4 age family without mid and width,83941,ok
+age_mid,1.33,A5 age_mid with experience,83941,ok
+experience_years,1.33,A5 age_mid with experience,83941,ok
