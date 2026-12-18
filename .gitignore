@@ -225,7 +225,9 @@ __marimo__/
 # Data
 data/raw/*
 data/interim/*
-data/processed/*
+data/processed/jobposts_features.parquet
+data/processed/jobposts_features_with_income_per_hour.parquet
+data/processed/ai_title_cleaning/batch_*.csv
 
 # Keep directory structure
 !data/raw/.gitkeep
