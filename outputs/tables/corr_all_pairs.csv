@@ -1,0 +1,92 @@
+var_1,var_2,n,pearson,spearman,pearson_log,gap_spearman_minus_pearson,built_from_each_other,abs_spearman
+min salary,avg salary,120808,0.999,1.0,0.999,0.001,True,1.0
+max salary,avg salary,120808,0.999,1.0,0.999,0.001,True,1.0
+max salary,min salary,120808,0.997,1.0,0.996,0.003,True,1.0
+income/hour,avg salary,76881,0.689,0.92,0.875,0.231,True,0.92
+income/hour,min salary,76881,0.688,0.92,0.873,0.231,True,0.92
+income/hour,max salary,76881,0.689,0.92,0.874,0.231,True,0.92
+weekly hours,avg salary,76898,0.002,-0.061,-0.004,-0.063,False,0.061
+weekly hours,min salary,76898,0.001,-0.061,-0.004,-0.063,False,0.061
+weekly hours,max salary,76898,0.002,-0.061,-0.004,-0.063,False,0.061
+weekly hours,income/hour,76881,-0.495,-0.346,-0.455,0.148,False,0.346
+experience,avg salary,120808,0.395,0.375,0.41,-0.02,False,0.375
+experience,min salary,120808,0.393,0.375,0.407,-0.018,False,0.375
+experience,max salary,120808,0.395,0.375,0.412,-0.02,False,0.375
+experience,income/hour,76881,0.275,0.358,0.364,0.083,False,0.358
+experience,weekly hours,231747,0.028,-0.001,0.028,-0.029,False,0.001
+age mid,avg salary,83941,0.303,0.264,0.307,-0.039,False,0.264
+age mid,min salary,83941,0.302,0.264,0.305,-0.038,False,0.264
+age mid,max salary,83941,0.303,0.264,0.308,-0.039,False,0.264
+age mid,income/hour,54406,0.215,0.253,0.279,0.038,False,0.253
+age mid,weekly hours,167089,0.035,0.025,0.035,-0.01,False,0.025
+age mid,experience,256030,0.545,0.474,0.545,-0.071,False,0.474
+min age,avg salary,88772,0.331,0.311,0.343,-0.02,False,0.311
+min age,min salary,88772,0.33,0.311,0.341,-0.019,False,0.311
+min age,max salary,88772,0.331,0.311,0.344,-0.02,False,0.311
+min age,income/hour,57388,0.239,0.309,0.319,0.07,False,0.309
+min age,weekly hours,174267,0.032,0.006,0.032,-0.026,False,0.006
+min age,experience,268475,0.662,0.638,0.662,-0.025,False,0.638
+min age,age mid,256030,0.738,0.67,0.738,-0.068,True,0.67
+max age,avg salary,91605,0.18,0.167,0.176,-0.013,False,0.167
+max age,min salary,91605,0.179,0.167,0.175,-0.012,False,0.167
+max age,max salary,91605,0.181,0.167,0.177,-0.013,False,0.167
+max age,income/hour,59475,0.125,0.156,0.152,0.031,False,0.156
+max age,weekly hours,181180,0.03,0.034,0.03,0.004,False,0.034
+max age,experience,277556,0.308,0.282,0.308,-0.026,False,0.282
+max age,age mid,256030,0.885,0.899,0.885,0.014,True,0.899
+max age,min age,256030,0.338,0.32,0.338,-0.018,True,0.32
+n benefits,avg salary,91987,0.137,0.177,0.168,0.04,False,0.177
+n benefits,min salary,91987,0.138,0.177,0.169,0.039,False,0.177
+n benefits,max salary,91987,0.136,0.177,0.167,0.041,False,0.177
+n benefits,income/hour,59432,0.1,0.15,0.15,0.05,False,0.15
+n benefits,weekly hours,178839,0.006,-0.033,0.006,-0.039,False,0.033
+n benefits,experience,273900,0.1,0.136,0.1,0.036,False,0.136
+n benefits,age mid,201977,0.029,0.047,0.029,0.018,False,0.047
+n benefits,min age,211191,0.088,0.113,0.088,0.024,False,0.113
+n benefits,max age,217591,-0.021,-0.0,-0.021,0.02,False,0.0
+n skills,avg salary,59303,0.096,0.074,0.093,-0.022,False,0.074
+n skills,min salary,59303,0.096,0.074,0.093,-0.022,False,0.074
+n skills,max salary,59303,0.096,0.074,0.094,-0.022,False,0.074
+n skills,income/hour,41651,0.064,0.057,0.08,-0.007,False,0.057
+n skills,weekly hours,136599,-0.005,-0.022,-0.005,-0.017,False,0.022
+n skills,experience,196574,0.126,0.149,0.126,0.022,False,0.149
+n skills,age mid,146681,0.057,0.062,0.057,0.004,False,0.062
+n skills,min age,152572,0.084,0.1,0.084,0.016,False,0.1
+n skills,max age,158126,0.027,0.026,0.027,-0.001,False,0.026
+n skills,n benefits,154182,0.082,0.096,0.082,0.014,False,0.096
+education,avg salary,46325,0.208,0.223,0.227,0.014,False,0.223
+education,min salary,46325,0.208,0.223,0.225,0.015,False,0.223
+education,max salary,46325,0.208,0.223,0.228,0.014,False,0.223
+education,income/hour,32601,0.166,0.224,0.22,0.059,False,0.224
+education,weekly hours,119194,-0.048,-0.069,-0.048,-0.022,False,0.069
+education,experience,171750,0.202,0.218,0.202,0.016,False,0.218
+education,age mid,134693,0.186,0.168,0.186,-0.018,False,0.168
+education,min age,139436,0.244,0.231,0.244,-0.012,False,0.231
+education,max age,143408,0.102,0.101,0.102,-0.0,False,0.101
+education,n benefits,138730,0.054,0.05,0.054,-0.004,False,0.05
+education,n skills,116914,0.087,0.093,0.087,0.005,False,0.093
+company size,avg salary,120808,0.088,0.125,0.115,0.037,False,0.125
+company size,min salary,120808,0.087,0.125,0.115,0.037,False,0.125
+company size,max salary,120808,0.088,0.125,0.115,0.037,False,0.125
+company size,income/hour,76881,0.033,0.095,0.074,0.061,False,0.095
+company size,weekly hours,231747,0.058,0.046,0.058,-0.011,False,0.046
+company size,experience,364838,0.136,0.182,0.136,0.045,False,0.182
+company size,age mid,256030,0.106,0.109,0.106,0.003,False,0.109
+company size,min age,268475,0.143,0.179,0.143,0.036,False,0.179
+company size,max age,277556,0.05,0.047,0.05,-0.003,False,0.047
+company size,n benefits,273900,0.374,0.408,0.374,0.034,False,0.408
+company size,n skills,196574,0.036,0.053,0.036,0.017,False,0.053
+company size,education,171750,0.011,0.021,0.011,0.01,False,0.021
+company age,avg salary,120808,0.027,0.029,0.032,0.002,False,0.029
+company age,min salary,120808,0.027,0.029,0.033,0.002,False,0.029
+company age,max salary,120808,0.026,0.029,0.031,0.003,False,0.029
+company age,income/hour,76881,0.003,0.018,0.017,0.015,False,0.018
+company age,weekly hours,231747,0.026,0.002,0.026,-0.024,False,0.002
+company age,experience,364838,0.053,0.032,0.053,-0.021,False,0.032
+company age,age mid,256030,0.087,0.077,0.087,-0.01,False,0.077
+company age,min age,268475,0.086,0.074,0.086,-0.012,False,0.074
+company age,max age,277556,0.058,0.058,0.058,0.0,False,0.058
+company age,n benefits,273900,-0.003,-0.012,-0.003,-0.009,False,0.012
+company age,n skills,196574,-0.029,-0.022,-0.029,0.007,False,0.022
+company age,education,171750,-0.029,-0.031,-0.029,-0.002,False,0.031
+company age,company size,364838,0.107,0.075,0.107,-0.032,False,0.075
