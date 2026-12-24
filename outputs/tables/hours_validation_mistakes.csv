@@ -1,1 +1,10 @@
-﻿round
+﻿round,RowNumber,text,column,parser,hand,notes
+round3,242917.0,به صورت حضوری دو روز در هفته ( یکشنبه و پنج شنبه ) و الباقی کار به صورت دورکاری,work_days_per_week,2,,"two office days, the rest remote; total days not stated"
+round3,350602.0,همه روزه + یکروز آف در هفته,work_days_per_week,,6.0,every day with one day off a week
+round3,359748.0,شنبه تا چهارشنبه 7:30 تا 18 و پنجشنه ها 7:30 تا 16,work_days_per_week,5,6.0,
+round3,273306.0,شنبه تا پنج شنبه 8الی 17 و 17 الی 19 اضافه کار,daily_hours,11.0,9.0,"17-19 is overtime, not counted"
+round3,359748.0,شنبه تا چهارشنبه 7:30 تا 18 و پنجشنه ها 7:30 تا 16,daily_hours,,10.5,
+round3,273306.0,شنبه تا پنج شنبه 8الی 17 و 17 الی 19 اضافه کار,weekly_hours,66.0,54.0,"17-19 is overtime, not counted"
+round3,359748.0,شنبه تا چهارشنبه 7:30 تا 18 و پنجشنه ها 7:30 تا 16,weekly_hours,,61.0,
+round3,359748.0,شنبه تا چهارشنبه 7:30 تا 18 و پنجشنه ها 7:30 تا 16,has_thursday_off,1,0.0,
+round3,59501.0,ایام هفته از 7 تا 16 و یا 16 تا 24,has_rotating_shift,0,1.0,two alternative shifts of 9 h and 8 h

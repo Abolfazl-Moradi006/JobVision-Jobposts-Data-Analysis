@@ -137,7 +137,8 @@ The parser returns missing for the affected value instead of guessing. Extend th
 3. Re-run the notebook. `H.score_labels` reports, per column: `accuracy_%` (both missing counts as agree), `wrong_value`, `false_fill` (the parser filled a value the text does not state: **the guess rate**), `missed` (lost coverage), `precision_%`. Tolerance: days and flags exact, daily ±0.25 h, weekly ±0.5 h.
 4. Read the mistakes, change the rules in `src/working_hours.py`, add a unit test for each fix, re-run the parser.
 5. Round 2: a **new** random sample of 100 rows (different seed, round-1 rows excluded), same procedure.
-6. Saved tables: `hours_validation_round1.csv`, `hours_validation_round2.csv`, `hours_validation_accuracy.csv`, `hours_validation_mistakes.csv`.
+6. Round 3: 100 more new rows, drawn after the rules were final and labelled from the text only, by Claude (an AI assistant) and not by a person. Rounds 1 and 2 were used to improve the rules, so their 100% is not an accuracy estimate. Round 3 gives 97% to 100% per column (98% for daily and weekly hours). After any rule change, draw a new sample.
+7. Saved tables: `hours_validation_round1.csv`, `hours_validation_round2.csv`, `hours_validation_round3.csv`, `hours_validation_accuracy.csv`, `hours_validation_mistakes.csv`.
 
 ## For Issue 6
 

@@ -13,3 +13,10 @@ round2,has_night_shift,100,100.0,0,0,0,70,100.0
 round2,has_thursday_off,100,100.0,0,0,0,85,100.0
 round2,has_thursday_half_day,100,100.0,0,0,0,77,100.0
 round2,has_rotating_shift,100,100.0,0,0,0,71,100.0
+round3,work_days_per_week,100,97.0,1,1,1,78,98.7
+round3,daily_hours,100,98.0,1,0,1,72,98.6
+round3,weekly_hours,100,98.0,1,0,1,63,98.4
+round3,has_night_shift,100,100.0,0,0,0,74,100.0
+round3,has_thursday_off,100,99.0,1,0,0,78,98.7
+round3,has_thursday_half_day,100,100.0,0,0,0,68,100.0
+round3,has_rotating_shift,100,99.0,1,0,0,77,98.7
