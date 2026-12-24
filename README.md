@@ -94,11 +94,11 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 | Step | Notebook | Needs | Produces |
 |---|---|---|---|
 | 0 | `download_data.py` | internet or CSV in `data/raw/` | `data/interim/jobposts_raw.parquet` |
-| 1 | `00_data_inspection` | raw parquet | `data/interim/jobvision_base.parquet`, dataset findings |
-| 2 | `01_missing_values` | `jobvision_base.parquet` | missing-value table, salary-hiding tests, `outputs/tables/weak_groups.csv`, disclosure-rate figures |
-| 3 | `02_feature_engineering` | `data/interim/jobvision_base.parquet` | `data/processed/jobposts_features.parquet` (76 columns), 7 separate tables in `data/processed/` (see below), mapping dictionary in `outputs/tables/` |
+| 1 | `00_data_inspection` | raw parquet | `data/interim/jobposts_base.parquet`, dataset findings |
+| 2 | `01_missing_values` | `jobposts_base.parquet` | missing-value table, salary-hiding tests, `outputs/tables/weak_groups.csv`, disclosure-rate figures |
+| 3 | `02_feature_engineering` | `data/interim/jobposts_base.parquet` | `data/processed/jobposts_features.parquet` (76 columns), 7 separate tables in `data/processed/` (see below), mapping dictionary in `outputs/tables/` |
 | 3b | `02b_working_hours_parser` | `data/processed/jobposts_features.parquet` | 11 working-hours columns added to the same file (same rows), validation and parse-rate tables in `outputs/tables/` (see `docs/Working_Hours_Parser.md`) |
-| 4 | `03_income_per_hour` | `data/processed/jobposts_features.parquet` | `Income_Per_Hour` index |
+| 4 | `03_income_per_hour` | `data/processed/jobposts_features.parquet`, the saved title files in `data/processed/ai_title_cleaning/` | `income_per_hour`, `income_per_hour_alt` and `income_per_hour_outlier` added to the same file, updated title files in `data/processed/ai_title_cleaning/`, income tables in `outputs/tables/` |
 | 5 | `04_distributions_relationships` | feature table | distributions, outliers, correlations |
 | 6 | `05_seasonality` | feature table | monthly and seasonal patterns |
 | 7 | `06_wage_dynamics_inflation` | feature table, price index | real-wage analysis |
@@ -113,7 +113,7 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 | 16 | `15_employer_clustering_optional` | feature table | employer types |
 
 
-> `data/interim/` is ignored by git, so run `download_data.py` and then `00_data_inspection` to create `jobvision_base.parquet` before the other notebooks.
+> `data/interim/` is ignored by git, so run `download_data.py` and then `00_data_inspection` to create `jobposts_base.parquet` before the other notebooks.
 
 *(Update the "Needs" and "Produces" columns as the notebooks are finished.)*
 
