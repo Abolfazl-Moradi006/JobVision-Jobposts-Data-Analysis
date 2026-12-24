@@ -1,0 +1,31 @@
+variable,VIF,set,n_rows,verdict
+experience_years,1.66,B1 all candidates (age_mid),14682,ok
+age_mid,1.63,B1 all candidates (age_mid),14682,ok
+edu_min_level,1.08,B1 all candidates (age_mid),14682,ok
+company_size_ord,1.26,B1 all candidates (age_mid),14682,ok
+company_age_ord,1.05,B1 all candidates (age_mid),14682,ok
+n_benefits,1.2,B1 all candidates (age_mid),14682,ok
+n_software_skills,1.02,B1 all candidates (age_mid),14682,ok
+weekly_hours,1.03,B1 all candidates (age_mid),14682,ok
+experience_years,1.79,"B2 same, min age instead of age_mid",15225,ok
+Jobpost_RequiredMinAge,1.82,"B2 same, min age instead of age_mid",15225,ok
+edu_min_level,1.09,"B2 same, min age instead of age_mid",15225,ok
+company_size_ord,1.27,"B2 same, min age instead of age_mid",15225,ok
+company_age_ord,1.05,"B2 same, min age instead of age_mid",15225,ok
+n_benefits,1.2,"B2 same, min age instead of age_mid",15225,ok
+n_software_skills,1.02,"B2 same, min age instead of age_mid",15225,ok
+weekly_hours,1.03,"B2 same, min age instead of age_mid",15225,ok
+experience_years,1.41,"B3 larger sample (no education, skills, benefits)",54419,ok
+age_mid,1.39,"B3 larger sample (no education, skills, benefits)",54419,ok
+company_size_ord,1.04,"B3 larger sample (no education, skills, benefits)",54419,ok
+company_age_ord,1.01,"B3 larger sample (no education, skills, benefits)",54419,ok
+weekly_hours,1.01,"B3 larger sample (no education, skills, benefits)",54419,ok
+experience_years,1.85,B4 B1 with both age limits,14682,ok
+Jobpost_RequiredMinAge,2.01,B4 B1 with both age limits,14682,ok
+Jobpost_RequiredMaxAge,1.39,B4 B1 with both age limits,14682,ok
+edu_min_level,1.09,B4 B1 with both age limits,14682,ok
+company_size_ord,1.28,B4 B1 with both age limits,14682,ok
+company_age_ord,1.05,B4 B1 with both age limits,14682,ok
+n_benefits,1.2,B4 B1 with both age limits,14682,ok
+n_software_skills,1.02,B4 B1 with both age limits,14682,ok
+weekly_hours,1.03,B4 B1 with both age limits,14682,ok

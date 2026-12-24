@@ -1,4 +1,0 @@
-﻿comparison,n_group,n_full_time,median_group_k,median_full_time_k,median_diff_k,mann_whitney_U,p_value,rank_biserial_r,effect_size,kruskal_H,kruskal_p,kruskal_eps_sq
-Part Time vs Full Time,1137,69186,63.51,59.39,4.12,41501454.5,1.396e-03,0.0552,negligible,477.69,3.261e-103,0.00619
-Full Time Or Part Time vs Full Time,4506,69186,47.24,59.39,-12.15,142122980.5,2.751e-23,-0.0882,negligible,477.69,3.261e-103,0.00619
-Project - based vs Full Time,1812,69186,89.08,59.39,29.69,79121213.0,3.036e-81,0.2623,small,477.69,3.261e-103,0.00619
