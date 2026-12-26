@@ -98,8 +98,8 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 | 2 | `01_missing_values` | `jobposts_base.parquet` | missing-value table, salary-hiding tests, `outputs/tables/weak_groups.csv`, disclosure-rate figures |
 | 3 | `02_feature_engineering` | `data/interim/jobposts_base.parquet` | `data/processed/jobposts_features.parquet` (76 columns), 7 separate tables in `data/processed/` (see below), mapping dictionary in `outputs/tables/` |
 | 3b | `02b_working_hours_parser` | `data/processed/jobposts_features.parquet` | 11 working-hours columns added to the same file (same rows), validation and parse-rate tables in `outputs/tables/` (see `docs/Working_Hours_Parser.md`) |
-| 4 | `03_income_per_hour` | `data/processed/jobposts_features.parquet`, the saved title files in `data/processed/ai_title_cleaning/` | `income_per_hour`, `income_per_hour_alt` and `income_per_hour_outlier` added to the same file, updated title files in `data/processed/ai_title_cleaning/`, income tables in `outputs/tables/` |
-| 5 | `04_distributions_relationships` | feature table | distributions, outliers, correlations |
+| 4 | `03_income_per_hour` | `data/processed/jobposts_features.parquet`, the saved title files in `data/processed/ai_title_cleaning/` | `data/processed/jobposts_features_with_income_per_hour.parquet` (hourly income in million Toman), the same index in Toman added to the feature table, updated title files in `data/processed/ai_title_cleaning/`, income tables in `outputs/tables/` |
+| 5 | `04_distributions_relationships` | `data/processed/jobposts_features_with_income_per_hour.parquet` (from notebook 03) | distributions, outliers, correlations (hourly income in thousand Toman) |
 | 6 | `05_seasonality` | feature table | monthly and seasonal patterns |
 | 7 | `06_wage_dynamics_inflation` | feature table, price index | real-wage analysis |
 | 8 | `07_geography` | feature table | province analysis |
