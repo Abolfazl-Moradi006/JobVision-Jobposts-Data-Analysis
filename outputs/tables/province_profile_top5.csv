@@ -1,0 +1,81 @@
+﻿province,province_ads,type,rank,name,ads,pct
+Tehran,235537,industry,1,Manufacturing & Production,42216,17.9
+Tehran,235537,industry,2,IT / Software / Hardware,20779,8.8
+Tehran,235537,industry,3,Trading / International Affairs,20207,8.6
+Tehran,235537,industry,4,Internet Provider / E-commerce / Online Services,15067,6.4
+Tehran,235537,industry,5,Consumer Goods / FMCG,14544,6.2
+Tehran,235537,job category,1,مالی و حسابداری,33717,14.3
+Tehran,235537,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,22855,9.7
+Tehran,235537,job category,3,مسئول دفتر / کارمند اداری و ثبت اطلاعات / تایپیست,19998,8.5
+Tehran,235537,job category,4,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,16941,7.2
+Tehran,235537,job category,5,مهندسی صنایع / مدیریت تولید / مدیریت پروژه / مدیریت عملیات,11715,5.0
+Isfahan,19445,industry,1,Manufacturing & Production,4459,22.9
+Isfahan,19445,industry,2,IT / Software / Hardware,2636,13.6
+Isfahan,19445,industry,3,Internet Provider / E-commerce / Online Services,1324,6.8
+Isfahan,19445,industry,4,Trading / International Affairs,1230,6.3
+Isfahan,19445,industry,5,Insurance,1160,6.0
+Isfahan,19445,job category,1,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,2569,13.2
+Isfahan,19445,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,2137,11.0
+Isfahan,19445,job category,3,مالی و حسابداری,1674,8.6
+Isfahan,19445,job category,4,توسعه نرم افزار و برنامه نویسی,1233,6.3
+Isfahan,19445,job category,5,تکنسین فنی / تعمیرکار / کارگر ماهر,1022,5.3
+Alborz,18983,industry,1,Manufacturing & Production,5458,28.8
+Alborz,18983,industry,2,Consumer Goods / FMCG,2505,13.2
+Alborz,18983,industry,3,Pharmaceutical,1878,9.9
+Alborz,18983,industry,4,Automotive,1499,7.9
+Alborz,18983,industry,5,Engineering Services / Technical Services & Solutions,1075,5.7
+Alborz,18983,job category,1,مهندسی صنایع / مدیریت تولید / مدیریت پروژه / مدیریت عملیات,1859,9.8
+Alborz,18983,job category,2,تکنسین فنی / تعمیرکار / کارگر ماهر,1662,8.8
+Alborz,18983,job category,3,مالی و حسابداری,1617,8.5
+Alborz,18983,job category,4,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,1478,7.8
+Alborz,18983,job category,5,کارگر ساده / نیروی خدماتی,1325,7.0
+Khorasan Razavi,12471,industry,1,Manufacturing & Production,2239,18.0
+Khorasan Razavi,12471,industry,2,IT / Software / Hardware,1549,12.4
+Khorasan Razavi,12471,industry,3,Internet Provider / E-commerce / Online Services,898,7.2
+Khorasan Razavi,12471,industry,4,Consumer Goods / FMCG,739,5.9
+Khorasan Razavi,12471,industry,5,Trading / International Affairs,665,5.3
+Khorasan Razavi,12471,job category,1,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,1940,15.6
+Khorasan Razavi,12471,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,1384,11.1
+Khorasan Razavi,12471,job category,3,مالی و حسابداری,1193,9.6
+Khorasan Razavi,12471,job category,4,دیجیتال مارکتینگ و سئو,801,6.4
+Khorasan Razavi,12471,job category,5,توسعه نرم افزار و برنامه نویسی,790,6.3
+Mazandaran,7612,industry,1,Manufacturing & Production,1875,24.6
+Mazandaran,7612,industry,2,Consumer Goods / FMCG,734,9.6
+Mazandaran,7612,industry,3,Internet Provider / E-commerce / Online Services,701,9.2
+Mazandaran,7612,industry,4,Insurance,665,8.7
+Mazandaran,7612,industry,5,IT / Software / Hardware,405,5.3
+Mazandaran,7612,job category,1,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,1607,21.1
+Mazandaran,7612,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,1221,16.0
+Mazandaran,7612,job category,3,مالی و حسابداری,483,6.3
+Mazandaran,7612,job category,4,تکنسین فنی / تعمیرکار / کارگر ماهر,302,4.0
+Mazandaran,7612,job category,5,دیجیتال مارکتینگ و سئو,295,3.9
+Kohgilooye & Boyerahmad,481,industry,1,Insurance,70,14.6
+Kohgilooye & Boyerahmad,481,industry,2,Internet Provider / E-commerce / Online Services,65,13.5
+Kohgilooye & Boyerahmad,481,industry,3,Oil & Gas / Petrochemical,59,12.3
+Kohgilooye & Boyerahmad,481,industry,4,Education / Research,49,10.2
+Kohgilooye & Boyerahmad,481,industry,5,Consumer Goods / FMCG,38,7.9
+Kohgilooye & Boyerahmad,481,job category,1,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,108,22.5
+Kohgilooye & Boyerahmad,481,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,80,16.6
+Kohgilooye & Boyerahmad,481,job category,3,مدیریت بیمه,49,10.2
+Kohgilooye & Boyerahmad,481,job category,4,آموزش / تدریس,29,6.0
+Kohgilooye & Boyerahmad,481,job category,5,دیجیتال مارکتینگ و سئو,25,5.2
+Khorasan Shomali,593,industry,1,Insurance,100,16.9
+Khorasan Shomali,593,industry,2,Internet Provider / E-commerce / Online Services,77,13.0
+Khorasan Shomali,593,industry,3,Education / Research,75,12.6
+Khorasan Shomali,593,industry,4,Manufacturing & Production,50,8.4
+Khorasan Shomali,593,industry,5,Consumer Goods / FMCG,48,8.1
+Khorasan Shomali,593,job category,1,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,185,31.2
+Khorasan Shomali,593,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,113,19.1
+Khorasan Shomali,593,job category,3,آموزش / تدریس,54,9.1
+Khorasan Shomali,593,job category,4,مدیریت بیمه,52,8.8
+Khorasan Shomali,593,job category,5,دیجیتال مارکتینگ و سئو,24,4.0
+Ilam,704,industry,1,Insurance,108,15.3
+Ilam,704,industry,2,Internet Provider / E-commerce / Online Services,98,13.9
+Ilam,704,industry,3,Oil & Gas / Petrochemical,93,13.2
+Ilam,704,industry,4,Education / Research,58,8.2
+Ilam,704,industry,5,Healthcare / Medical Services,44,6.2
+Ilam,704,job category,1,فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار,144,20.5
+Ilam,704,job category,2,فروش و بازاریابی - سطوح کارشناسی و مدیریتی,121,17.2
+Ilam,704,job category,3,مدیریت بیمه,62,8.8
+Ilam,704,job category,4,دیجیتال مارکتینگ و سئو,52,7.4
+Ilam,704,job category,5,آموزش / تدریس,38,5.4

@@ -102,7 +102,7 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 | 5 | `04_distributions_relationships` | `data/processed/jobposts_features_with_income_per_hour.parquet` (from notebook 03) | distributions, outliers, correlations (hourly income in thousand Toman) |
 | 6 | `05_seasonality` | feature table | monthly and seasonal patterns |
 | 7 | `06_wage_dynamics_inflation` | feature table, price index | real-wage analysis |
-| 8 | `07_geography` | feature table | province analysis |
+| 8 | `07_geography` | `data/processed/jobposts_features.parquet`, `data/interim/jobposts_base.parquet` (duplicate check) | ads per province, ads per 100,000 people (2016 census), provinces with very few ads, job vs company province; 7 `province_*.csv` tables and 3 figures |
 | 9 | `08_industry_job_sectors` | feature table | industry by job-category tables |
 | 10 | `09_salary_modeling` | feature table | salary models, variable ranking |
 | 11 | `10_gender` | feature table | gender tests and regression |
@@ -123,7 +123,8 @@ Make sure you ran `pip install -e .` (section 4), then run `download_data.py` an
 
 - Part A: Only 33.1% of ads (120,808 of 364,838) show a salary, and the rest hide it completely. Hiding is **not random**: it depends mainly on company size (disclosure falls from 43.5% for 11-50 employees to 16.6% for 1001-5000), then on job category and industry (banking 12.1% and telecom 13.6% hide most, healthcare 53.5% hides least). Salary results therefore describe only the ads that show their salary. Salaries are in millions of Toman per month.
 - Part A (features): We built 27 new columns plus 7 separate multi-hot and one-hot tables, with no parsing failures in any JSON column. About 53% of ads state no education, 46% no software skills and 64% no language requirement, and these stay missing (not 0). A bachelor's degree is the lowest accepted level in about 82% of ads that state education, Excel, Word and PowerPoint are the most requested skills, and English is 98.7% of language requirements. Full-time jobs are 87.3% of ads, and 55.7% state no gender preference (among ads with a preference, 59.4% ask for men).
-- Part B: ...
+- Part B (geography): Tehran has 64.6% of the ads with 16.6% of the population, and 5 provinces hold 80% of the ads. Per 100,000 people, Tehran (1,775) and Alborz (700) lead, and Sistan & Baluchestan (49) is last. Twelve provinces have less than 0.5% of the ads each, and about 90% of their ads come from companies based in another province. Population is from the 2016 census of the Statistical Centre of Iran.
+- Part B (other topics): ...
 - Part C: ...
 - Part D: ...
 
