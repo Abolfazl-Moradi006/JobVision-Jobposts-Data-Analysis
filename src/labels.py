@@ -1,0 +1,101 @@
+"""Short English names of the job categories and industries, used in charts and tables."""
+
+# job category in the data -> short English name
+JOB_EN = {
+    "مالی و حسابداری": "Finance and accounting",
+    "فروش و بازاریابی - سطوح کارشناسی و مدیریتی": "Sales and marketing (professional)",
+    "فروش و بازاریابی - فروشنده / بازاریاب و ویزیتور / صندوقدار": "Sellers, visitors and cashiers",
+    "مسئول دفتر / کارمند اداری و ثبت اطلاعات / تایپیست": "Office and admin",
+    "مهندسی صنایع / مدیریت تولید / مدیریت پروژه / مدیریت عملیات": "Industrial eng. and operations",
+    "توسعه نرم افزار و برنامه نویسی": "Software development",
+    "کارگر ساده / نیروی خدماتی": "Labour and service staff",
+    "شبکه / DevOps / پشتیبانی سخت افزاری و نرم افزاری": "Network, DevOps and IT support",
+    "دیجیتال مارکتینگ و سئو": "Digital marketing and SEO",
+    "تکنسین فنی / تعمیرکار / کارگر ماهر": "Technicians and skilled workers",
+    "منابع انسانی": "Human resources",
+    "بازرگانی / تجارت": "Trade and commerce",
+    "خدمات و پشتیبانی مشتریان": "Customer support",
+    "مهندسی مکانیک / مهندسی هوا و فضا": "Mechanical engineering",
+    "مهندسی برق": "Electrical engineering",
+    "لجستیک / حمل و نقل / انبارداری": "Logistics and warehouse",
+    "طراحی گرافیک / طراحی انیمیشن و موشن گرافیک": "Graphic and motion design",
+    "تحلیل و توسعه کسب و کار / استراتژی / برنامه ریزی": "Business analysis and strategy",
+    "مهندسی عمران": "Civil engineering",
+    "مدیریت بیمه": "Insurance management",
+    "ترجمه / تولید محتوا / نویسندگی و ویراستاری": "Translation and content",
+    "راننده / مسئول توزیع / پیک موتوری": "Drivers and couriers",
+    "خرید / تدارکات": "Purchasing",
+    "آموزش / تدریس": "Teaching",
+    "نماینده علمی / مدرپ": "Medical representative",
+    "بهداشت، ایمنی و محیط زیست (HSE)": "HSE",
+    "داروسازی / بیوشیمی / شیمی": "Pharmacy and chemistry",
+    "نگهبان": "Security guard",
+    "مدیر اجرایی / مدیر داخلی": "Executive / internal manager",
+    "مهندسی معماری و شهرسازی": "Architecture and urban planning",
+    "حقوقی": "Legal",
+    "طراحی رابط و تجربه کاربری (UI/UX)": "UI/UX design",
+    "تحصیل دار / کارپرداز": "Collection and errands",
+    "طراحی صنعتی / نقشه کشی صنعتی": "Industrial design and drafting",
+    "مهندسی شیمی / مهندسی نفت و گاز": "Chemical and petroleum eng.",
+    "مدیر محصول / مالک محصول": "Product management",
+    "پرستار و بهیار / تکنسین حوزه سلامت و درمان / دستیار پزشک": "Nurses and medical assistants",
+    "مدیر فروشگاه / مدیر رستوران": "Store / restaurant manager",
+    "مهندسی صنایع غذایی": "Food engineering",
+    "روابط عمومی": "Public relations",
+    "علوم داده / هوش مصنوعی": "Data science and AI",
+    "تست نرم افزار": "Software testing",
+    "پژوهش": "Research",
+    "باریستا / کافی من / گارسون": "Baristas and waiters",
+    "زیست شناسی / علوم زیستی / علوم آزمایشگاهی": "Biology and lab sciences",
+    "مهندسی معدن / زمین شناسی": "Mining and geology",
+    "آشپز": "Cook",
+    "مشاغل حوزه فیلم و سینما": "Film and video",
+    "مهندسی مواد و متالورژی": "Materials engineering",
+    "عکاسی": "Photography",
+    "معامله گر و تحلیل گر بازارهای مالی": "Traders and market analysts",
+    "مدیرعامل / مدیر کارخانه": "CEO / factory manager",
+    "مهندسی پلیمر": "Polymer engineering",
+    "مهندسی کشاورزی / علوم دامی": "Agricultural engineering",
+    "روانشناسی / مشاوره / علوم اجتماعی": "Psychology and social sciences",
+    "پزشک / دندانپزشک / دامپزشک": "Doctors, dentists and vets",
+    "مهندسی پزشکی": "Medical engineering",
+}
+
+# only the long industry names; the others stay as they are
+INDUSTRY_SHORT = {
+    "Manufacturing & Production": "Manufacturing",
+    "IT / Software / Hardware": "IT and software",
+    "Trading / International Affairs": "Trading",
+    "Consumer Goods / FMCG": "Consumer goods (FMCG)",
+    "Internet Provider / E-commerce / Online Services": "Internet and e-commerce",
+    "Engineering Services / Technical Services & Solutions": "Engineering services",
+    "Oil & Gas / Petrochemical": "Oil, gas and petrochemical",
+    "Retail / Shopping center / Store": "Retail",
+    "Consumer Electonics / Home Appliances": "Home appliances",
+    "Education / Research": "Education and research",
+    "Healthcare / Medical Services": "Healthcare",
+    "General Services / Contractor": "Contractors",
+    "Construction / Building Materials & Equipment": "Construction",
+    "Finance / Investment": "Finance and investment",
+    "Marketing / Advertising": "Marketing and advertising",
+    "Travel / Hotel / Tourism": "Travel and tourism",
+    "Catering / Restaurant / Food and Beverage": "Restaurants and catering",
+    "Transportation / Logistics": "Transport and logistics",
+    "Business Services / Consulting": "Business consulting",
+    "Broadcast / Media / Publishing": "Media and publishing",
+    "Fashion / Luxury Goods": "Fashion and luxury goods",
+    "Energy / Power Plant": "Energy and power plants",
+    "Design / Arts": "Design and arts",
+    "Technology and Innovation / VC / Accelerator": "Innovation and VC",
+    "Property & Real Estate": "Real estate",
+}
+
+
+def job_en(names):
+    """Series of job categories -> short English names (rare ones become 'Other')."""
+    return names.map(JOB_EN).fillna("Other (rare categories)")
+
+
+def industry_short(names):
+    """Series of industries -> shorter names."""
+    return names.replace(INDUSTRY_SHORT)
