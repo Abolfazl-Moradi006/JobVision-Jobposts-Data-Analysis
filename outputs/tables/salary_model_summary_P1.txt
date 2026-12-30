@@ -1,0 +1,162 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             log_salary   R-squared:                       0.520
+Model:                            OLS   Adj. R-squared:                  0.518
+Method:                 Least Squares   F-statistic:                     397.7
+Date:                Tue, 29 Dec 2026   Prob (F-statistic):               0.00
+Time:                        18:54:08   Log-Likelihood:                -7444.1
+No. Observations:               46434   AIC:                         1.516e+04
+Df Residuals:                   46297   BIC:                         1.636e+04
+Df Model:                         136                                         
+Covariance Type:                  HC3                                         
+===========================================================================================================================================
+                                                                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------------
+const                                                                       1.2617      0.025     50.133      0.000       1.212       1.311
+experience                                                                  0.1141      0.002     50.241      0.000       0.110       0.119
+weekly_hours                                                                0.0014      0.000      5.807      0.000       0.001       0.002
+hours_missing                                                               0.0043      0.003      1.415      0.157      -0.002       0.010
+is_remote                                                                  -0.0147      0.008     -1.895      0.058      -0.030       0.001
+is_internship                                                              -0.0175      0.010     -1.764      0.078      -0.037       0.002
+age_mid                                                                     0.0141      0.000     28.927      0.000       0.013       0.015
+age_missing                                                                 0.0579      0.005     11.310      0.000       0.048       0.068
+experience_sq                                                              -0.0025      0.000     -9.116      0.000      -0.003      -0.002
+skill_microsoft_excel                                                      -0.0272      0.007     -4.015      0.000      -0.040      -0.014
+skill_microsoft_word                                                       -0.0387      0.006     -6.737      0.000      -0.050      -0.027
+skill_microsoft_powerpoint                                                  0.0133      0.005      2.697      0.007       0.004       0.023
+skill_microsoft_outlook                                                    -0.0034      0.005     -0.680      0.497      -0.013       0.006
+skill_adobe_photoshop                                                      -0.0596      0.010     -5.765      0.000      -0.080      -0.039
+skill_sepidar                                                              -0.0051      0.007     -0.766      0.444      -0.018       0.008
+skill_microsoft_access                                                     -0.0192      0.007     -2.591      0.010      -0.034      -0.005
+skill_rahkaran                                                             -0.0020      0.008     -0.260      0.795      -0.017       0.013
+skill_wordpress                                                            -0.0587      0.016     -3.768      0.000      -0.089      -0.028
+skill_microsoft_project                                                     0.0087      0.009      0.955      0.340      -0.009       0.026
+skill_hamkaran_system                                                      -0.0124      0.008     -1.467      0.142      -0.029       0.004
+skill_adobe_illustrator                                                     0.0271      0.013      2.004      0.045       0.001       0.054
+skill_autocad                                                              -0.0182      0.010     -1.736      0.083      -0.039       0.002
+skill_microsoft_visio                                                      -0.0148      0.010     -1.465      0.143      -0.035       0.005
+skill_adobe_premiere                                                       -0.0289      0.013     -2.181      0.029      -0.055      -0.003
+n_software_skills                                                           0.0096      0.002      5.519      0.000       0.006       0.013
+has_software_skills                                                        -0.0062      0.006     -0.960      0.337      -0.019       0.006
+company_size_ord                                                            0.0200      0.001     15.599      0.000       0.017       0.022
+company_age_ord                                                            -0.0070      0.001     -5.948      0.000      -0.009      -0.005
+benefit_bonus                                                               0.0013      0.003      0.367      0.713      -0.006       0.008
+benefit_health_insurance                                                    0.0253      0.004      6.708      0.000       0.018       0.033
+benefit_occasional_packages_and_gifts                                      -0.0073      0.004     -2.043      0.041      -0.014      -0.000
+benefit_commision                                                           0.0676      0.005     14.305      0.000       0.058       0.077
+benefit_loan                                                                0.0434      0.004     11.523      0.000       0.036       0.051
+benefit_lunch                                                               0.0027      0.004      0.687      0.492      -0.005       0.010
+benefit_transportation                                                      0.0011      0.005      0.231      0.817      -0.008       0.010
+benefit_learning_stipends                                                   0.0086      0.005      1.667      0.096      -0.002       0.019
+benefit_flexible_working_hours                                              0.0356      0.006      5.622      0.000       0.023       0.048
+benefit_breakfast                                                          -0.0189      0.005     -3.949      0.000      -0.028      -0.010
+n_other_benefits                                                            0.0213      0.002     11.212      0.000       0.018       0.025
+has_benefits_listed                                                         0.0099      0.005      2.182      0.029       0.001       0.019
+job_category_Other                                                         -0.0385      0.009     -4.113      0.000      -0.057      -0.020
+job_category_آموزش / تدریس                                                 -0.3313      0.022    -14.855      0.000      -0.375      -0.288
+job_category_بازرگانی / تجارت                                              -0.0440      0.010     -4.387      0.000      -0.064      -0.024
+job_category_بهداشت، ایمنی و محیط زیست (HSE)                               -0.1103      0.015     -7.284      0.000      -0.140      -0.081
+job_category_تحصیل دار / کارپرداز                                          -0.2976      0.015    -19.638      0.000      -0.327      -0.268
+job_category_تحلیل و توسعه کسب و کار / استراتژی / برنامه ریزی               0.0230      0.013      1.829      0.067      -0.002       0.048
+job_category_ترجمه / تولید محتوا / نویسندگی و ویراستاری                    -0.1634      0.014    -11.374      0.000      -0.192      -0.135
+job_category_توسعه نرم افزار و برنامه نویسی                                 0.2415      0.013     19.022      0.000       0.217       0.266
+job_category_تکنسین فنی / تعمیرکار / کارگر ماهر                            -0.1440      0.009    -16.425      0.000      -0.161      -0.127
+job_category_خدمات و پشتیبانی مشتریان                                      -0.1776      0.009    -18.821      0.000      -0.196      -0.159
+job_category_خرید / تدارکات                                                -0.1181      0.012    -10.187      0.000      -0.141      -0.095
+job_category_داروسازی / بیوشیمی / شیمی                                     -0.0382      0.024     -1.611      0.107      -0.085       0.008
+job_category_دیجیتال مارکتینگ و سئو                                        -0.0682      0.013     -5.169      0.000      -0.094      -0.042
+job_category_راننده / مسئول توزیع / پیک موتوری                             -0.1633      0.012    -13.497      0.000      -0.187      -0.140
+job_category_شبکه / DevOps / پشتیبانی سخت افزاری و نرم افزاری              -0.0199      0.011     -1.785      0.074      -0.042       0.002
+job_category_طراحی گرافیک / طراحی انیمیشن و موشن گرافیک                    -0.1071      0.013     -8.177      0.000      -0.133      -0.081
+job_category_فروش و بازاریابی - سطوح کارشناسی و مدیریتی                     0.1041      0.007     15.320      0.000       0.091       0.117
+job_category_لجستیک / حمل و نقل / انبارداری                                -0.1463      0.009    -16.231      0.000      -0.164      -0.129
+job_category_مالی و حسابداری                                               -0.0974      0.007    -13.358      0.000      -0.112      -0.083
+job_category_مدیر اجرایی / مدیر داخلی                                       0.0656      0.022      2.936      0.003       0.022       0.109
+job_category_مدیریت بیمه                                                    0.1600      0.022      7.291      0.000       0.117       0.203
+job_category_مسئول دفتر / کارمند اداری و ثبت اطلاعات / تایپیست             -0.2525      0.007    -37.335      0.000      -0.266      -0.239
+job_category_منابع انسانی                                                  -0.0936      0.009     -9.948      0.000      -0.112      -0.075
+job_category_مهندسی برق                                                    -0.0373      0.010     -3.650      0.000      -0.057      -0.017
+job_category_مهندسی صنایع / مدیریت تولید / مدیریت پروژه / مدیریت عملیات    -0.0244      0.009     -2.832      0.005      -0.041      -0.008
+job_category_مهندسی عمران                                                  -0.0523      0.016     -3.247      0.001      -0.084      -0.021
+job_category_مهندسی معماری و شهرسازی                                       -0.0463      0.021     -2.176      0.030      -0.088      -0.005
+job_category_مهندسی مکانیک / مهندسی هوا و فضا                              -0.0097      0.010     -0.924      0.355      -0.030       0.011
+job_category_نماینده علمی / مدرپ                                            0.1170      0.014      8.320      0.000       0.089       0.145
+job_category_نگهبان                                                        -0.2944      0.014    -21.130      0.000      -0.322      -0.267
+job_category_کارگر ساده / نیروی خدماتی                                     -0.3243      0.007    -44.166      0.000      -0.339      -0.310
+industry_Agriculture                                                       -0.0826      0.015     -5.507      0.000      -0.112      -0.053
+industry_Architecture                                                      -0.0507      0.019     -2.686      0.007      -0.088      -0.014
+industry_Automotive                                                        -0.0333      0.007     -4.928      0.000      -0.047      -0.020
+industry_Broadcast / Media / Publishing                                    -0.0644      0.011     -6.051      0.000      -0.085      -0.044
+industry_Business Services / Consulting                                     0.0416      0.012      3.441      0.001       0.018       0.065
+industry_Catering / Restaurant / Food and Beverage                         -0.0080      0.013     -0.610      0.542      -0.034       0.018
+industry_Construction / Building Materials & Equipment                     -0.0537      0.008     -6.374      0.000      -0.070      -0.037
+industry_Consumer Electonics / Home Appliances                             -0.0440      0.008     -5.713      0.000      -0.059      -0.029
+industry_Consumer Goods / FMCG                                             -0.0111      0.006     -1.933      0.053      -0.022       0.000
+industry_Design / Arts                                                     -0.0747      0.011     -6.521      0.000      -0.097      -0.052
+industry_Education / Research                                               0.0735      0.012      6.098      0.000       0.050       0.097
+industry_Energy / Power Plant                                               0.1062      0.014      7.830      0.000       0.080       0.133
+industry_Engineering Services / Technical Services & Solutions             -0.0075      0.007     -1.158      0.247      -0.020       0.005
+industry_Fashion / Luxury Goods                                            -0.0282      0.014     -2.008      0.045      -0.056      -0.001
+industry_Finance / Investment                                              -0.0216      0.011     -1.974      0.048      -0.043      -0.000
+industry_General Services / Contractor                                     -0.0121      0.009     -1.284      0.199      -0.031       0.006
+industry_Healthcare / Medical Services                                     -0.0316      0.009     -3.524      0.000      -0.049      -0.014
+industry_IT / Software / Hardware                                           0.0302      0.007      4.240      0.000       0.016       0.044
+industry_Insurance                                                          0.0689      0.014      4.782      0.000       0.041       0.097
+industry_Internet Provider / E-commerce / Online Services                   0.0365      0.007      5.324      0.000       0.023       0.050
+industry_Marketing / Advertising                                           -0.0104      0.011     -0.935      0.350      -0.032       0.011
+industry_Medical Devices                                                   -0.0153      0.009     -1.675      0.094      -0.033       0.003
+industry_Oil & Gas / Petrochemical                                         -0.0112      0.007     -1.536      0.124      -0.026       0.003
+industry_Other                                                              0.0898      0.012      7.196      0.000       0.065       0.114
+industry_Pharmaceutical                                                     0.0286      0.009      3.139      0.002       0.011       0.046
+industry_Retail / Shopping center / Store                                  -0.0128      0.008     -1.651      0.099      -0.028       0.002
+industry_Technology and Innovation / VC / Accelerator                       0.0592      0.020      2.946      0.003       0.020       0.099
+industry_Telecom                                                            0.0431      0.017      2.583      0.010       0.010       0.076
+industry_Trading / International Affairs                                   -0.0415      0.005     -8.129      0.000      -0.052      -0.032
+industry_Transportation / Logistics                                        -0.0065      0.014     -0.458      0.647      -0.034       0.021
+industry_Travel / Hotel / Tourism                                          -0.0348      0.012     -2.967      0.003      -0.058      -0.012
+province_Alborz                                                            -0.0303      0.006     -5.034      0.000      -0.042      -0.019
+province_Azarbayjan Sharghi                                                -0.0633      0.011     -5.549      0.000      -0.086      -0.041
+province_Fars                                                              -0.0957      0.011     -8.651      0.000      -0.117      -0.074
+province_Ghazvin                                                           -0.0437      0.011     -4.066      0.000      -0.065      -0.023
+province_Ghom                                                              -0.0646      0.011     -5.640      0.000      -0.087      -0.042
+province_Gilan                                                             -0.1580      0.013    -11.823      0.000      -0.184      -0.132
+province_Isfahan                                                           -0.0555      0.007     -7.458      0.000      -0.070      -0.041
+province_Khoozestan                                                        -0.0703      0.012     -6.001      0.000      -0.093      -0.047
+province_Khorasan Razavi                                                   -0.1157      0.008    -14.132      0.000      -0.132      -0.100
+province_Mazandaran                                                        -0.1034      0.010    -10.510      0.000      -0.123      -0.084
+province_Other provinces                                                   -0.0570      0.005    -10.523      0.000      -0.068      -0.046
+work_type_Full Time Or Part Time                                            0.0195      0.008      2.467      0.014       0.004       0.035
+work_type_Part Time                                                        -0.1111      0.011     -9.973      0.000      -0.133      -0.089
+work_type_Project - based                                                   0.1595      0.014     11.247      0.000       0.132       0.187
+ownership_Governmental                                                     -0.0382      0.016     -2.321      0.020      -0.071      -0.006
+ownership_Non - profit / NGO / Charity                                     -0.0465      0.013     -3.522      0.000      -0.072      -0.021
+ownership_Not stated                                                        0.0059      0.004      1.389      0.165      -0.002       0.014
+education_Associate                                                        -0.0006      0.007     -0.088      0.930      -0.014       0.013
+education_Master or higher                                                  0.0943      0.009     10.745      0.000       0.077       0.112
+education_Not stated                                                        0.0291      0.004      7.676      0.000       0.022       0.037
+english_Advanced                                                            0.0627      0.006     11.106      0.000       0.052       0.074
+english_Basic                                                              -0.0112      0.005     -2.284      0.022      -0.021      -0.002
+english_Intermediate                                                        0.0203      0.004      5.102      0.000       0.012       0.028
+english_Not required                                                        0.0725      0.030      2.399      0.016       0.013       0.132
+month_2                                                                     0.0379      0.015      2.496      0.013       0.008       0.068
+month_3                                                                     0.1042      0.015      6.805      0.000       0.074       0.134
+month_4                                                                     0.1613      0.015     10.545      0.000       0.131       0.191
+month_5                                                                     0.1889      0.015     12.433      0.000       0.159       0.219
+month_6                                                                     0.2282      0.015     15.042      0.000       0.198       0.258
+month_7                                                                     0.2314      0.015     15.155      0.000       0.201       0.261
+month_8                                                                     0.2957      0.015     19.365      0.000       0.266       0.326
+month_9                                                                     0.2830      0.015     18.562      0.000       0.253       0.313
+month_10                                                                    0.3000      0.015     19.566      0.000       0.270       0.330
+month_11                                                                    0.3589      0.015     23.504      0.000       0.329       0.389
+month_12                                                                    0.3658      0.016     23.351      0.000       0.335       0.396
+==============================================================================
+Omnibus:                     8114.913   Durbin-Watson:                   1.699
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            28962.656
+Skew:                           0.862   Prob(JB):                         0.00
+Kurtosis:                       6.463   Cond. No.                     2.17e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 2.17e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
