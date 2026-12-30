@@ -25,3 +25,8 @@
 - [Shirkavand] add `src/working_hours.py` (`parse_working_hours`, never raises) and `src/hours_tools.py` (apply to a table, `hours_suspicious` flag, text-pattern study, blind manual-validation sheets and scoring, parse-success report)
 - [Shirkavand] add unit tests in `tests/` (hand-computed cases, invariants, random-text crash test)
 - [Shirkavand] add `notebooks/02b_working_hours_parser.ipynb` and the rules, column and unsupported-pattern tables `hours_parser_rules.csv`, `hours_new_columns.csv`, `hours_unsupported_patterns.csv`
+- [Shirkavand] finish notebooks `05_seasonality`, `06_wage_dynamics_inflation`, `08_industry_job_sectors`, `10_gender`, `11_sector_share_change`, `12_education_vs_experience`, `13_peak_income_age` and `14_job_clustering`, each with a final report and a business conclusion
+- [Shirkavand] add `16_extra_analysis.ipynb`: skill premium, remote work and salary guide
+- [Shirkavand] add shared chart style and labels (`src/chart_style.py`, `src/labels.py`, `src/titles.py`), redraw charts in notebooks 01, 03 and 04, add business conclusions to 00, 02, 02b and 03
+- [Shirkavand] add the Persian management report in `reports/`: web page, full PDF, 13-page PDF and the build script
+- [Shirkavand] update the README: team, run order, main findings, outside data sources
