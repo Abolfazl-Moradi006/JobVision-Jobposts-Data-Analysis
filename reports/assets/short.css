@@ -1,0 +1,31 @@
+/* Short report: made for A4 paper, on top of style.css */
+.short main { max-inline-size: 900px; } .short main > section { padding-block: 40px 0; }
+.short h2 { color: var(--blue); } .short h3 { color: var(--ink); } .short h4 { margin-block: 18px 4px; }
+.short .toc { display: block; } .toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { display: flex; gap: 10px; align-items: baseline; } .toc li::after { content: attr(data-p); order: 3; color: var(--ink); }
+.toc a { order: 1; color: inherit; text-decoration: none; } .toc li::before { content: ""; order: 2; flex: 1; border-block-end: 1px dotted var(--grey); }
+.toc .ch { font-weight: 700; color: var(--ink); margin-block-start: 8px; } .toc li:not(.ch) { padding-inline-start: 26px; }
+ol.fa { list-style: persian; padding-inline-start: 26px; } ol.fa li { margin-block-end: 6px; } ol.fa li::marker { color: var(--blue); font-weight: 700; }
+.short .chart, .short table { margin-block: 14px 18px; } .short .chart details { display: none; }
+.rec th { inline-size: 6em; background: var(--pale); color: var(--deep); font-weight: 700; } .rec td { background: var(--card); }
+.fd { display: grid; grid-template-columns: 1fr 1.12fr; gap: 0 28px; align-items: start; margin-block-end: 20px; }
+@media screen and (max-width: 760px) { .fd { grid-template-columns: minmax(0, 1fr); } }
+.cover .besm { font-weight: 600; text-align: center; } .cover .en { font-family: Vazirmatn, sans-serif; text-align: right; }
+.team { display: flex; gap: 90px; padding-block-start: 22px; border-block-start: 1px solid #ffffff59; } .team h2 { color: #fff; font-size: 17px; margin: 0 0 8px; } .team p { margin: 0; font-size: 18px; }
+.cover .date { margin-block: 28px 0; font-weight: 600; } .cover .date { display: flex; gap: 24px; }
+
+@page { margin: 22mm 18mm 18mm;
+  @top-right { content: "بازار کار ایران در آینهٔ آگهی‌های جاب‌ویژن"; font: 9pt Vazirmatn; color: #5b6577; }
+  @bottom-center { content: "صفحهٔ " counter(page, persian) " از " counter(pages, persian); font: 9.5pt Vazirmatn; color: #5b6577; } }
+@page :first { margin: 0; @top-right { content: ""; } @bottom-center { content: ""; } }
+@media print {
+  .short main > section { padding-block: 0 5mm; } .short .new, .short .toc { break-before: page; }
+  .short .cover { padding: 16mm 18mm 0; } .short .cover .besm { margin-block-end: 14mm; } .short .cover .kind { margin-block-start: 34mm; } .short .cover .lead { margin-block: 4mm 24mm; }
+  .short h2 { font-size: 17pt; margin-block: 0 3mm; } .short h3 { font-size: 13pt; margin-block: 5mm 1.5mm; } .short h3.new { margin-block-start: 0; } .short h4 { font-size: 11pt; } .short main p, .short main li { text-align: justify; } .short .refs li, .short .chart p { text-align: start; } .short [dir=ltr] p { text-align: left; }
+  .short .team h2 { font-size: 12pt; margin: 0 0 2mm; } .short .team p { font-size: 12.5pt; }
+  .abs { font-size: 10pt; line-height: 1.65; } caption { font-size: 10.5pt; padding-block: 0 5px; } .short aside { padding: 10px 16px; margin-block: 0 4mm; } .short aside h4 { margin: 0 0 2px; } .short .orgs { margin-block-end: 0; } .short .row { min-block-size: 23px; } .short .track { block-size: 21px; } #s9, #s12, .fd, .keep, .rec, .words { break-inside: avoid; }
+  .fd { gap: 0 6mm; margin-block-end: 4mm; } .fd h3 { margin-block-start: 0; } .fd .chart { margin-block: 1mm 0; padding: 12px 14px 6px; } .fd aside { margin: 0; }
+  .fd .row { grid-template-columns: 37% 1fr; gap: 8px; } .fd .lab { font-size: 8.5pt; line-height: 1.3; } .fd .hbars .track em { font-size: 8.5pt; } .short .stack b { block-size: 17px; font-size: 8pt; } .short .line { block-size: 135px; margin-block-end: 32px; } .keep .chart { padding-block: 10px 4px; margin-block: 2mm; } .keep h3 { margin-block-start: 2mm; }
+  .words td { padding-block: 2.5px; } #s10 li, #s11 li { margin-block-end: 2px; } #s10 p, #s11 p { margin-block-end: 1.5mm; }
+  .toc li { font-size: 10.5pt; line-height: 1.75; }
+}
