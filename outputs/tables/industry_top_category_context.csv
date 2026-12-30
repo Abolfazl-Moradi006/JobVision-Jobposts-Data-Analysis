@@ -1,0 +1,25 @@
+﻿industry,category,ads,mean_experience,states_degree_pct,bachelor_or_more_pct_of_stated,ads_with_salary,median_salary
+Manufacturing,Finance and accounting,11260,3.1,75,95,3530,13.5
+Manufacturing,Sales and marketing (professional),6876,2.6,47,94,2213,13.5
+Manufacturing,Industrial eng. and operations,6178,3.0,81,95,1651,13.5
+IT and software,Software development,6990,1.9,43,96,1792,17.5
+IT and software,"Network, DevOps and IT support",5070,1.9,66,90,961,13.5
+IT and software,Sales and marketing (professional),1957,2.1,45,92,553,13.5
+Trading,Finance and accounting,5507,3.0,78,95,1980,13.5
+Trading,Sales and marketing (professional),3244,2.7,35,90,1266,13.5
+Trading,"Sellers, visitors and cashiers",3240,1.2,15,68,1575,13.5
+Consumer goods (FMCG),Sales and marketing (professional),4485,3.4,49,94,1228,17.5
+Consumer goods (FMCG),"Sellers, visitors and cashiers",3797,1.1,10,43,1706,13.5
+Consumer goods (FMCG),Finance and accounting,3595,2.8,88,95,1073,13.5
+Internet and e-commerce,Digital marketing and SEO,3307,1.0,14,76,1915,11.0
+Internet and e-commerce,"Sellers, visitors and cashiers",3073,0.7,9,63,1347,9.0
+Internet and e-commerce,Sales and marketing (professional),2683,1.6,24,75,616,13.5
+Engineering services,Electrical engineering,1913,2.3,86,92,571,13.5
+Engineering services,Civil engineering,1644,4.5,73,98,471,17.5
+Engineering services,Office and admin,1397,1.6,25,82,547,9.0
+Automotive,Finance and accounting,1760,3.2,87,96,557,13.5
+Automotive,Industrial eng. and operations,1746,3.0,89,96,408,13.5
+Automotive,Technicians and skilled workers,1246,2.2,47,28,418,11.0
+Pharmaceutical,Medical representative,2755,1.4,56,92,897,13.5
+Pharmaceutical,Pharmacy and chemistry,1766,2.3,88,99,292,13.5
+Pharmaceutical,Finance and accounting,1655,3.4,88,97,345,13.5

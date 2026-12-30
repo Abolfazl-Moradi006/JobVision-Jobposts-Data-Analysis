@@ -1,0 +1,11 @@
+﻿model,term,effect_pct,ci_low,ci_high,ads,r2,years,ads_at_step
+experience steps,C(exp_step)[T.1],4.81,4.23,5.39,120808,0.59,1,30191
+experience steps,C(exp_step)[T.2],14.07,13.43,14.72,120808,0.59,2,29323
+experience steps,C(exp_step)[T.3],29.9,29.06,30.74,120808,0.59,3,20030
+experience steps,C(exp_step)[T.4],49.74,48.24,51.27,120808,0.59,4,4313
+experience steps,C(exp_step)[T.5],67.35,65.85,68.85,120808,0.59,5,7529
+experience steps,C(exp_step)[T.6],81.17,76.87,85.57,120808,0.59,6,744
+experience steps,C(exp_step)[T.7],96.81,92.69,101.03,120808,0.59,7,893
+experience steps,C(exp_step)[T.8],101.47,96.37,106.7,120808,0.59,8,601
+experience steps,C(exp_step)[T.9],127.77,105.43,152.54,120808,0.59,9,40
+experience steps,C(exp_step)[T.10],129.05,124.42,133.78,120808,0.59,10,1399

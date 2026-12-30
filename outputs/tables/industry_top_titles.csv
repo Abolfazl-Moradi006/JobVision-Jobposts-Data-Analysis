@@ -1,0 +1,321 @@
+﻿industry,title,ads,share_pct,rank
+Agriculture,کارشناس فروش,266,16.0,1
+Agriculture,حسابدار,116,7.0,2
+Agriculture,منشی / مسئول دفتر,33,2.0,3
+Agriculture,بازاریاب / ویزیتور,32,1.9,4
+Agriculture,کارشناس فروش آزاد,32,1.9,5
+Agriculture,سرپرست و مدیر کارخانه,28,1.7,6
+Agriculture,کارشناس فروش تلفنی,25,1.5,7
+Agriculture,مهندس کشاورزی,23,1.4,8
+Agriculture,کارشناس فروش منطقه,20,1.2,9
+Architecture,مهندس معمار,134,8.1,1
+Architecture,مهندس معماری,99,6.0,2
+Architecture,حسابدار,87,5.2,3
+Architecture,منشی / مسئول دفتر,81,4.9,4
+Architecture,کارشناس فروش,67,4.0,5
+Architecture,کارشناس معماری,34,2.0,6
+Architecture,طراح دکوراسیون داخلی,31,1.9,7
+Architecture,کارمند اداری,31,1.9,8
+Architecture,بازاریاب / ویزیتور,28,1.7,9
+Architecture,کارآموز معماری,24,1.4,10
+Automotive,کارشناس فروش,663,4.3,1
+Automotive,حسابدار,607,3.9,2
+Automotive,بازاریاب / ویزیتور,248,1.6,3
+Automotive,نیروی خدمات,195,1.3,4
+Automotive,کارشناس بازرگانی خارجی,190,1.2,5
+Automotive,مهندس مکانیک,175,1.1,6
+Automotive,کارشناس کنترل کیفیت,174,1.1,7
+Automotive,منشی / مسئول دفتر,171,1.1,8
+Automotive,کارشناس تضمین کیفیت,162,1.1,9
+Automotive,انباردار,154,1.0,10
+Banking,کارشناس عملیات,207,5.3,1
+Banking,پشتیبان دستگاه کارتخوان,141,3.6,2
+Banking,آزمونگر فنی و مهندس کنترل کیفیت نرم افزار,82,2.1,3
+Banking,کارشناس پشتیبانی نرم افزار,61,1.5,4
+Banking,منشی / مسئول دفتر,60,1.5,5
+Banking,بانکدار,54,1.4,6
+Banking,کارشناس پشتیبانی خود پرداز,51,1.3,7
+Banking,کارشناس شبکه,47,1.2,8
+Banking,برنامه نویس Front-End,44,1.1,9
+Banking,کارشناس بازاریابی و پذیرش دستگاه کارتخوان بانکی,44,1.1,10
+Business consulting,کارشناس فروش,165,4.2,1
+Business consulting,حسابدار,138,3.5,2
+Business consulting,منشی / مسئول دفتر,100,2.6,3
+Business consulting,کارمند اداری,98,2.5,4
+Business consulting,کارآموز منتورینگ,88,2.3,5
+Business consulting,پرسشگر میدانی,70,1.8,6
+Business consulting,کارآموز برنامه نویسی Front End,60,1.5,7
+Business consulting,کارشناس فروش تلفنی,51,1.3,8
+Business consulting,کارآموز منتورینگ علم داده,49,1.3,9
+Business consulting,طراح گرافیک,42,1.1,10
+Construction,کارشناس فروش,677,10.1,1
+Construction,حسابدار,445,6.6,2
+Construction,منشی / مسئول دفتر,212,3.2,3
+Construction,کارشناس دفتر فنی,152,2.3,4
+Construction,بازاریاب / ویزیتور,107,1.6,5
+Construction,کارمند اداری,83,1.2,6
+Construction,انباردار,81,1.2,7
+Construction,مهندس عمران,76,1.1,8
+Construction,نیروی خدمات,75,1.1,9
+Construction,کمک حسابدار,69,1.0,10
+Consumer goods (FMCG),بازاریاب / ویزیتور,1040,4.2,1
+Consumer goods (FMCG),حسابدار,833,3.3,2
+Consumer goods (FMCG),سرپرست فروش,653,2.6,3
+Consumer goods (FMCG),کارشناس فروش,565,2.3,4
+Consumer goods (FMCG),فروشنده و بازاریاب,322,1.3,5
+Consumer goods (FMCG),فروشنده,296,1.2,6
+Consumer goods (FMCG),مدیر شعبه,256,1.0,7
+Consumer goods (FMCG),انباردار,255,1.0,8
+Consumer goods (FMCG),کارشناس حسابداری فروش,248,1.0,9
+Consumer goods (FMCG),منشی / مسئول دفتر,245,1.0,10
+Contractors,حسابدار,594,8.7,1
+Contractors,کارشناس دفتر فنی,203,3.0,2
+Contractors,منشی / مسئول دفتر,198,2.9,3
+Contractors,کارمند اداری,147,2.2,4
+Contractors,کارشناس HSE,138,2.0,5
+Contractors,کارشناس فروش,128,1.9,6
+Contractors,مهندس عمران,112,1.6,7
+Contractors,نیروی خدمات,104,1.5,8
+Contractors,منشی اداری,89,1.3,9
+Contractors,کارشناس برنامه ریزی و کنترل پروژه,89,1.3,10
+Design and arts,طراح گرافیک,270,15.9,1
+Design and arts,کارشناس فروش تلفنی,270,15.9,2
+Design and arts,کارشناس فروش,42,2.5,3
+Design and arts,منشی / مسئول دفتر,40,2.4,4
+Design and arts,حسابدار,34,2.0,5
+Design and arts,طراح گرافیست,28,1.6,6
+Design and arts,طراح گرافیک و تدوین گر,27,1.6,7
+Design and arts,انیماتور و انیمیشن ساز,26,1.5,8
+Design and arts,کارمند اداری,24,1.4,9
+Design and arts,ادمین اینستاگرام,23,1.4,10
+Education and research,مدرس زبان انگلیسی,905,8.8,1
+Education and research,کارشناس فروش,316,3.1,2
+Education and research,حسابدار,293,2.8,3
+Education and research,کارشناس فروش تلفنی,271,2.6,4
+Education and research,کارمند اداری,238,2.3,5
+Education and research,منشی / مسئول دفتر,190,1.8,6
+Education and research,اعطای نمایندگی,131,1.3,7
+Education and research,مدرس زبان آلمانی,127,1.2,8
+Education and research,اساتید دوره های بین المللی IELTS iBT FCE و CAE,111,1.1,9
+Education and research,طراح گرافیک,110,1.1,10
+Energy and power plants,حسابدار,56,3.1,1
+Energy and power plants,منشی / مسئول دفتر,37,2.1,2
+Energy and power plants,کارشناس فروش,32,1.8,3
+Energy and power plants,مهندس مکانیک,29,1.6,4
+Energy and power plants,کارشناس برنامه ریزی و کنترل پروژه,25,1.4,5
+Energy and power plants,مهندس برق,22,1.2,6
+Energy and power plants,مهندس برق قدرت,22,1.2,7
+Engineering services,کارشناس فروش,864,5.5,1
+Engineering services,حسابدار,682,4.4,2
+Engineering services,منشی / مسئول دفتر,444,2.8,3
+Engineering services,مهندس عمران,367,2.3,4
+Engineering services,مهندس مکانیک,356,2.3,5
+Engineering services,مهندس برق,267,1.7,6
+Engineering services,کارمند اداری,247,1.6,7
+Engineering services,کارشناس کنترل پروژه,175,1.1,8
+Engineering services,منشی اداری,165,1.1,9
+Engineering services,کارشناس مکانیک,164,1.0,10
+Fashion and luxury goods,فروشنده فروشگاه,278,11.0,1
+Fashion and luxury goods,فروشنده,147,5.8,2
+Fashion and luxury goods,کارشناس فروش,146,5.8,3
+Fashion and luxury goods,حسابدار,106,4.2,4
+Fashion and luxury goods,ادمین اینستاگرام,63,2.5,5
+Fashion and luxury goods,طراح گرافیک,51,2.0,6
+Fashion and luxury goods,بازاریاب / ویزیتور,49,1.9,7
+Fashion and luxury goods,مدیر فروشگاه,45,1.8,8
+Fashion and luxury goods,منشی / مسئول دفتر,38,1.5,9
+Fashion and luxury goods,انباردار,36,1.4,10
+Finance and investment,حسابدار,431,6.5,1
+Finance and investment,منشی / مسئول دفتر,168,2.5,2
+Finance and investment,کارشناس فروش,167,2.5,3
+Finance and investment,کارشناس تولید محتوا,74,1.1,4
+Finance and investment,کارشناس مالی و حسابداری,73,1.1,5
+Finance and investment,نیروی خدماتی و نظافت,71,1.1,6
+Finance and investment,برنامه نویس Full Stack,70,1.1,7
+Finance and investment,برنامه نویس Back-End,69,1.0,8
+Finance and investment,برنامه نویس Front-End,69,1.0,9
+Finance and investment,کارشناس منابع انسانی,69,1.0,10
+Healthcare,کارشناس فروش تلفنی,1297,16.6,1
+Healthcare,منشی / مسئول دفتر,393,5.0,2
+Healthcare,کارشناس فروش,228,2.9,3
+Healthcare,حسابدار,222,2.8,4
+Healthcare,دستیار دندانپزشک,189,2.4,5
+Healthcare,بازاریاب تلفنی,176,2.2,6
+Healthcare,بازاریاب / ویزیتور,150,1.9,7
+Healthcare,نماینده علمی,147,1.9,8
+Healthcare,نیروی خدمات,128,1.6,9
+Healthcare,ادمین اینستاگرام,107,1.4,10
+Home appliances,کارشناس فروش,1017,9.6,1
+Home appliances,حسابدار,407,3.8,2
+Home appliances,بازاریاب / ویزیتور,223,2.1,3
+Home appliances,فروشنده فروشگاه,210,2.0,4
+Home appliances,متصدی امور فروشگاهی,158,1.5,5
+Home appliances,منشی / مسئول دفتر,142,1.3,6
+Home appliances,کارشناس فروش فروشگاه های زنجیره ای,124,1.2,7
+Home appliances,مدیر فروشگاه,115,1.1,8
+Home appliances,کارمند فروش و بازاریابی,93,0.9,9
+Home appliances,کارمند اداری,88,0.8,10
+IT and software,کارشناس فروش,1222,4.0,1
+IT and software,کارآموز طراح سایت,953,3.2,2
+IT and software,حسابدار,671,2.2,3
+IT and software,برنامه نویس Front-End,631,2.1,4
+IT and software,منشی / مسئول دفتر,471,1.6,5
+IT and software,برنامه نویس Back-End,437,1.4,6
+IT and software,کارشناس پشتیبانی نرم افزار,297,1.0,7
+IT and software,کارمند اداری,246,0.8,8
+IT and software,طراح گرافیک,238,0.8,9
+IT and software,کارشناس تولید محتوا,216,0.7,10
+Innovation and VC,حسابدار,55,3.7,1
+Innovation and VC,کارشناس فروش,46,3.1,2
+Innovation and VC,طراح گرافیک,30,2.0,3
+Innovation and VC,منشی / مسئول دفتر,26,1.7,4
+Innovation and VC,کارشناس تولید محتوا,26,1.7,5
+Innovation and VC,برنامه نویس Back-End,21,1.4,6
+Innovation and VC,نیروی خدماتی و نظافت,20,1.3,7
+Insurance,اعطای نمایندگی بیمه سامان,1346,14.3,1
+Insurance,کارشناس فروش بیمه,1078,11.5,2
+Insurance,مدیر فروش,571,6.1,3
+Insurance,کارشناس فروش,543,5.8,4
+Insurance,کارشناس بیمه,485,5.2,5
+Insurance,مدیر فروش منطقه,341,3.6,6
+Insurance,نماینده بیمه,314,3.3,7
+Insurance,اعطای نمایندگی بیمه,261,2.8,8
+Insurance,مدیر فروش و بازاریابی,255,2.7,9
+Insurance,مدیریت فروش بیمه,226,2.4,10
+Internet and e-commerce,کارشناس فروش,1221,4.9,1
+Internet and e-commerce,کارشناس فروش تلفنی,910,3.7,2
+Internet and e-commerce,حسابدار,382,1.5,3
+Internet and e-commerce,کارشناس فروش بیمه,366,1.5,4
+Internet and e-commerce,کارشناس توسعه کسب و کار,355,1.4,5
+Internet and e-commerce,طراح سایت,330,1.3,6
+Internet and e-commerce,طراحی سایت با وردپرس,330,1.3,7
+Internet and e-commerce,بازاریاب / ویزیتور,313,1.3,8
+Internet and e-commerce,کارآموز طراحی سایت وردپرس,293,1.2,9
+Internet and e-commerce,طراح گرافیک,262,1.1,10
+Manufacturing,حسابدار,4465,6.3,1
+Manufacturing,کارشناس فروش,3723,5.2,2
+Manufacturing,منشی / مسئول دفتر,1099,1.5,3
+Manufacturing,بازاریاب / ویزیتور,1009,1.4,4
+Manufacturing,انباردار,931,1.3,5
+Manufacturing,کارمند اداری,873,1.2,6
+Manufacturing,مهندس مکانیک,860,1.2,7
+Manufacturing,کارگر ساده,828,1.2,8
+Manufacturing,کارشناس کنترل کیفیت,770,1.1,9
+Manufacturing,نیروی خدمات,671,0.9,10
+Marketing and advertising,کارشناس فروش تلفنی,566,9.5,1
+Marketing and advertising,بازاریاب / ویزیتور,486,8.1,2
+Marketing and advertising,کارشناس فروش,436,7.3,3
+Marketing and advertising,طراح گرافیک,256,4.3,4
+Marketing and advertising,حسابدار,162,2.7,5
+Marketing and advertising,منشی / مسئول دفتر,137,2.3,6
+Marketing and advertising,ادمین اینستاگرام,98,1.6,7
+Marketing and advertising,بازاریاب تلفنی,96,1.6,8
+Marketing and advertising,مدیر فروش و بازاریابی,90,1.5,9
+Marketing and advertising,پرسشگر میدانی,70,1.2,10
+Media and publishing,طراح گرافیک,194,5.8,1
+Media and publishing,کارشناس فروش,193,5.7,2
+Media and publishing,حسابدار,132,3.9,3
+Media and publishing,کارمند اداری,91,2.7,4
+Media and publishing,منشی / مسئول دفتر,84,2.5,5
+Media and publishing,کارگر ساده,54,1.6,6
+Media and publishing,کارشناس تولید محتوا,37,1.1,7
+Media and publishing,کارشناس فروش تلفنی,31,0.9,8
+Media and publishing,بازاریاب / ویزیتور,29,0.9,9
+Media and publishing,کارشناس فروش بین الملل,29,0.9,10
+Medical Devices,کارشناس فروش,1024,14.7,1
+Medical Devices,حسابدار,434,6.2,2
+Medical Devices,منشی / مسئول دفتر,186,2.7,3
+Medical Devices,کارمند اداری,161,2.3,4
+Medical Devices,بازاریاب / ویزیتور,159,2.3,5
+Medical Devices,کارشناس فروش تجهیزات پزشکی,143,2.1,6
+Medical Devices,کارشناس فروش تلفنی,96,1.4,7
+Medical Devices,نماینده علمی,93,1.3,8
+Medical Devices,تکنسین فنی,91,1.3,9
+Medical Devices,انباردار,77,1.1,10
+"Oil, gas and petrochemical",حسابدار,577,4.3,1
+"Oil, gas and petrochemical",کارشناس فروش,455,3.4,2
+"Oil, gas and petrochemical",منشی / مسئول دفتر,384,2.9,3
+"Oil, gas and petrochemical",مهندس مکانیک,235,1.8,4
+"Oil, gas and petrochemical",کارشناس برنامه ریزی و کنترل پروژه,218,1.6,5
+"Oil, gas and petrochemical",کارشناس بازرگانی,213,1.6,6
+"Oil, gas and petrochemical",کارشناس مکانیک,162,1.2,7
+"Oil, gas and petrochemical",نیروی خدمات,160,1.2,8
+"Oil, gas and petrochemical",کارمند اداری,160,1.2,9
+"Oil, gas and petrochemical",کارشناس بازرگانی خارجی,139,1.0,10
+Pharmaceutical,نماینده علمی,2183,15.0,1
+Pharmaceutical,حسابدار,418,2.9,2
+Pharmaceutical,کارشناس فروش,268,1.8,3
+Pharmaceutical,نیروی خدمات,209,1.4,4
+Pharmaceutical,کارشناس تضمین کیفیت,195,1.3,5
+Pharmaceutical,کارگر انبار,181,1.2,6
+Pharmaceutical,مسئول فنی,165,1.1,7
+Pharmaceutical,کارشناس بازرگانی خارجی,161,1.1,8
+Pharmaceutical,منشی / مسئول دفتر,136,0.9,9
+Pharmaceutical,فروشنده دارویی,135,0.9,10
+Real estate,مشاور فروش املاک,278,24.7,1
+Real estate,مشاور املاک,129,11.4,2
+Real estate,کارشناس فروش,116,10.3,3
+Real estate,منشی / مسئول دفتر,63,5.6,4
+Real estate,منشی اداری,29,2.6,5
+Real estate,کارشناس فروش املاک,25,2.2,6
+Real estate,مشاور فروش,20,1.8,7
+Restaurants and catering,صندوق دار,249,5.9,1
+Restaurants and catering,حسابدار,229,5.4,2
+Restaurants and catering,باریستا,198,4.7,3
+Restaurants and catering,آشپز,183,4.3,4
+Restaurants and catering,سالن کار,136,3.2,5
+Restaurants and catering,کارگر ساده,108,2.5,6
+Restaurants and catering,ویتر,95,2.2,7
+Restaurants and catering,کمک آشپز,84,2.0,8
+Restaurants and catering,پیک موتوری,72,1.7,9
+Restaurants and catering,نیروی خدمات,70,1.6,10
+Retail,فروشنده فروشگاه,1015,8.6,1
+Retail,حسابدار,538,4.6,2
+Retail,فروشنده,514,4.4,3
+Retail,کارشناس فروش,512,4.4,4
+Retail,بازاریاب / ویزیتور,269,2.3,5
+Retail,کارمند فروش,204,1.7,6
+Retail,صندوق دار,181,1.5,7
+Retail,ادمین اینستاگرام,144,1.2,8
+Retail,انباردار,138,1.2,9
+Retail,منشی / مسئول دفتر,121,1.0,10
+Telecom,کارشناس فروش,81,1.9,1
+Telecom,حسابدار,58,1.4,2
+Telecom,منشی / مسئول دفتر,45,1.1,3
+Telecom,نیروی خدماتی و نظافت,42,1.0,4
+Telecom,کارشناس مرکز تماس,42,1.0,5
+Telecom,برنامه نویس Front-End,30,0.7,6
+Telecom,برنامه نویس Back-End,25,0.6,7
+Telecom,پذیرشگر,23,0.5,8
+Telecom,تکنسین ایمنی,22,0.5,9
+Telecom,مهندس DevOps,22,0.5,10
+Trading,حسابدار,2419,9.5,1
+Trading,کارشناس فروش,2308,9.1,2
+Trading,منشی / مسئول دفتر,947,3.7,3
+Trading,کارشناس بازرگانی خارجی,670,2.6,4
+Trading,کارمند اداری,605,2.4,5
+Trading,بازاریاب / ویزیتور,555,2.2,6
+Trading,کارشناس بازرگانی,475,1.9,7
+Trading,کمک حسابدار,397,1.6,8
+Trading,نیروی خدماتی و نظافت,310,1.2,9
+Trading,نیروی خدمات,306,1.2,10
+Transport and logistics,کارشناس فروش,403,9.8,1
+Transport and logistics,حسابدار,320,7.7,2
+Transport and logistics,کارمند اداری,132,3.2,3
+Transport and logistics,منشی / مسئول دفتر,99,2.4,4
+Transport and logistics,کارشناس عملیات,59,1.4,5
+Transport and logistics,راننده,58,1.4,6
+Transport and logistics,کمک حسابدار,51,1.2,7
+Transport and logistics,کارشناس مالی و حسابداری,46,1.1,8
+Transport and logistics,بازاریاب / ویزیتور,44,1.1,9
+Transport and logistics,منشی اداری,44,1.1,10
+Travel and tourism,حسابدار,205,4.7,1
+Travel and tourism,کارشناس فروش,162,3.7,2
+Travel and tourism,کارمند اداری,94,2.2,3
+Travel and tourism,منشی / مسئول دفتر,93,2.2,4
+Travel and tourism,طراح گرافیک,65,1.5,5
+Travel and tourism,کارشناس تولید محتوا,63,1.5,6
+Travel and tourism,نیروی خدمات,52,1.2,7
+Travel and tourism,کارمند فروش,39,0.9,8
+Travel and tourism,کارشناس مرکز تماس,31,0.7,9
+Travel and tourism,کارمند اداری فروش,31,0.7,10

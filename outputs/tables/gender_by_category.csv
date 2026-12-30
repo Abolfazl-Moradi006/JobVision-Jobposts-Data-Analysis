@@ -1,0 +1,54 @@
+﻿category,any,female,male,ads,salary_ads_female,salary_ads_male,female_vs_male_salary_pct,lean
+Drivers and couriers,4.8,0.4,94.8,4337,6,1720,,94.3
+Security guard,3.1,1.5,95.4,2240,13,758,,94.0
+Collection and errands,5.5,0.7,93.8,1650,5,544,,93.1
+Technicians and skilled workers,13.7,2.4,84.0,12678,88,3700,-19.7,81.6
+Logistics and warehouse,18.8,3.1,78.1,7904,73,1909,-4.6,75.0
+CEO / factory manager,23.6,3.1,73.3,573,7,140,,70.2
+Mining and geology,23.1,3.8,73.1,710,9,161,,69.3
+Civil engineering,39.9,3.3,56.9,4665,38,844,,53.6
+Mechanical engineering,45.7,2.0,52.3,8631,54,1265,-22.5,50.3
+Store / restaurant manager,40.7,4.7,54.6,1156,31,179,,49.9
+Labour and service staff,21.6,14.3,64.2,14538,989,4418,-8.9,49.9
+Materials engineering,41.8,4.2,53.9,662,8,98,,49.7
+HSE,42.4,5.4,52.2,3037,34,494,,46.9
+Electrical engineering,53.4,3.5,43.1,8250,73,1116,-25.2,39.6
+Purchasing,44.8,8.3,46.9,3841,81,470,-13.5,38.6
+"Network, DevOps and IT support",62.4,2.9,34.7,14285,102,1042,-19.1,31.7
+Cook,44.6,12.3,43.0,690,51,156,-19.5,30.7
+Industrial eng. and operations,60.9,5.0,34.2,18742,269,1736,-24.9,29.2
+Polymer engineering,55.8,9.1,35.1,552,14,61,,26.1
+Food engineering,53.5,10.8,35.7,1056,45,113,,24.9
+Chemical and petroleum eng.,62.2,7.6,30.2,1201,33,109,,22.6
+Industrial design and drafting,65.8,8.7,25.5,1460,40,139,,16.8
+Business analysis and strategy,77.1,3.5,19.4,6060,63,268,-12.3,15.9
+Executive / internal manager,45.9,20.4,33.7,2206,160,232,-17.6,13.3
+Pharmacy and chemistry,64.7,11.4,23.9,2544,73,141,-2.9,12.6
+Biology and lab sciences,55.6,18.1,26.2,755,38,44,,8.1
+Traders and market analysts,88.8,2.6,8.6,581,3,16,,6.0
+Software development,91.1,2.1,6.8,15302,105,361,-19.2,4.7
+Legal,71.5,12.1,16.4,1955,90,90,-11.3,4.3
+Product management,90.4,3.0,6.7,1185,13,21,,3.7
+Sales and marketing (professional),66.3,15.0,18.7,38400,2401,2221,-23.2,3.7
+Data science and AI,93.4,1.6,5.0,925,1,12,,3.4
+Human resources,66.0,16.2,17.8,10154,505,542,-17.9,1.5
+Software testing,91.5,3.5,4.9,875,7,7,,1.4
+Research,83.7,8.2,8.1,842,27,31,,-0.1
+Insurance management,90.7,5.2,4.1,4595,100,64,-38.8,-1.2
+Film and video,72.7,14.4,12.9,675,41,34,,-1.5
+UI/UX design,94.2,3.7,2.2,1767,32,19,,-1.5
+Public relations,69.9,17.1,13.0,1027,78,53,-16.6,-4.2
+Trade and commerce,62.9,20.7,16.3,10102,726,452,-16.5,-4.4
+Architecture and urban planning,64.4,21.0,14.6,2093,154,100,-27.7,-6.4
+Finance and accounting,60.3,23.5,16.2,42863,3746,2205,-20.5,-7.2
+Baristas and waiters,60.5,24.1,15.4,797,118,58,-7.5,-8.7
+Medical representative,85.3,13.3,1.4,3596,141,22,,-11.8
+"Sellers, visitors and cashiers",61.3,25.4,13.3,35576,3830,2041,-15.7,-12.0
+Customer support,56.0,28.6,15.4,8820,1036,351,-10.0,-13.1
+Graphic and motion design,72.7,22.1,5.2,6864,607,139,-19.6,-16.9
+Teaching,76.6,20.4,3.0,3666,230,33,,-17.4
+Digital marketing and SEO,75.1,21.7,3.2,13009,1102,165,-21.9,-18.5
+Translation and content,70.6,25.0,4.3,4547,497,66,-17.9,-20.7
+Photography,51.2,36.4,12.4,596,77,16,,-24.0
+Nurses and medical assistants,31.5,60.2,8.3,1157,268,26,,-51.9
+Office and admin,22.2,69.1,8.7,24725,7164,766,-12.3,-60.4

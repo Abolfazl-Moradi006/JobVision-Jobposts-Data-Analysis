@@ -1,0 +1,12 @@
+﻿model,term,effect_pct,ci_low,ci_high,ads,r2
+"one step, straight line",edu_level,8.11,7.33,8.9,46325,0.62
+"one step, straight line",experience,10.4,10.22,10.59,46325,0.62
+degrees and curve,"C(education, Treatment('Associate'))[T.Bachelor]",4.41,3.45,5.37,46325,0.62
+degrees and curve,"C(education, Treatment('Associate'))[T.Master or more]",18.67,16.91,20.45,46325,0.62
+degrees and curve,experience,12.5,12.05,12.95,46325,0.62
+degrees and curve,I(experience ** 2),-0.23,-0.28,-0.19,46325,0.62
+interaction,edu_level,6.13,4.95,7.33,46325,0.62
+interaction,experience,8.65,7.87,9.44,46325,0.62
+interaction,edu_level:experience,0.77,0.43,1.11,46325,0.62
+highest degree instead of lowest,max_level,10.42,9.61,11.24,46325,0.62
+highest degree instead of lowest,experience,10.32,10.13,10.5,46325,0.62

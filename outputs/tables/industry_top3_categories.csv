@@ -1,0 +1,45 @@
+﻿industry,ads,first,second,third,top3_share_pct,top_share_pct,entropy
+Manufacturing,71350,Finance and accounting (16%),Sales and marketing (professional) (10%),Industrial eng. and operations (9%),34.1,15.8,0.77
+IT and software,30251,Software development (23%),"Network, DevOps and IT support (17%)",Sales and marketing (professional) (6%),46.3,23.1,0.68
+Trading,25419,Finance and accounting (22%),Sales and marketing (professional) (13%),"Sellers, visitors and cashiers (13%)",47.2,21.7,0.66
+Consumer goods (FMCG),25028,Sales and marketing (professional) (18%),"Sellers, visitors and cashiers (15%)",Finance and accounting (14%),47.5,17.9,0.71
+Internet and e-commerce,24789,Digital marketing and SEO (13%),"Sellers, visitors and cashiers (12%)",Sales and marketing (professional) (11%),36.6,13.3,0.72
+Engineering services,15668,Electrical engineering (12%),Civil engineering (10%),Office and admin (9%),31.6,12.2,0.75
+Automotive,15385,Finance and accounting (11%),Industrial eng. and operations (11%),Technicians and skilled workers (8%),30.9,11.4,0.76
+Pharmaceutical,14514,Medical representative (19%),Pharmacy and chemistry (12%),Finance and accounting (11%),42.6,19.0,0.72
+"Oil, gas and petrochemical",13418,Industrial eng. and operations (13%),Finance and accounting (12%),Mechanical engineering (10%),34.2,12.9,0.75
+Retail,11751,"Sellers, visitors and cashiers (31%)",Finance and accounting (11%),Sales and marketing (professional) (9%),50.9,30.9,0.67
+Home appliances,10597,Sales and marketing (professional) (16%),"Sellers, visitors and cashiers (16%)",Finance and accounting (12%),43.4,15.7,0.72
+Education and research,10323,Teaching (31%),Office and admin (9%),Sales and marketing (professional) (7%),47.1,31.1,0.66
+Insurance,9389,Insurance management (45%),Sales and marketing (professional) (31%),"Sellers, visitors and cashiers (13%)",89.1,45.4,0.37
+Healthcare,7824,Sales and marketing (professional) (16%),"Sellers, visitors and cashiers (16%)",Office and admin (13%),44.6,16.1,0.71
+Medical Devices,6960,Sales and marketing (professional) (18%),Finance and accounting (13%),"Sellers, visitors and cashiers (12%)",42.8,18.4,0.71
+Contractors,6789,Finance and accounting (17%),Civil engineering (14%),Office and admin (10%),41.8,17.4,0.73
+Construction,6695,Finance and accounting (14%),Sales and marketing (professional) (12%),"Sellers, visitors and cashiers (11%)",37.1,14.2,0.73
+Finance and investment,6600,Finance and accounting (23%),Office and admin (8%),Software development (8%),39.0,22.5,0.71
+Marketing and advertising,5982,"Sellers, visitors and cashiers (31%)",Sales and marketing (professional) (14%),Digital marketing and SEO (11%),55.3,30.9,0.61
+Travel and tourism,4325,"Sellers, visitors and cashiers (13%)",Office and admin (11%),Sales and marketing (professional) (11%),35.2,13.3,0.72
+Restaurants and catering,4255,Labour and service staff (16%),Baristas and waiters (13%),"Sellers, visitors and cashiers (12%)",40.7,15.9,0.69
+Telecom,4214,"Network, DevOps and IT support (16%)",Software development (11%),Electrical engineering (11%),37.8,16.0,0.72
+Transport and logistics,4132,Finance and accounting (16%),Sales and marketing (professional) (14%),Logistics and warehouse (13%),42.9,16.2,0.69
+Banking,3937,"Network, DevOps and IT support (24%)",Software development (20%),Finance and accounting (8%),51.3,23.9,0.64
+Business consulting,3893,Office and admin (10%),Sales and marketing (professional) (10%),Software development (9%),29.1,10.3,0.78
+Media and publishing,3369,Graphic and motion design (13%),Office and admin (11%),Sales and marketing (professional) (10%),33.7,12.9,0.74
+Fashion and luxury goods,2528,"Sellers, visitors and cashiers (32%)",Finance and accounting (9%),Digital marketing and SEO (9%),50.0,31.6,0.65
+Energy and power plants,1794,Electrical engineering (13%),Industrial eng. and operations (10%),Mechanical engineering (10%),33.1,12.6,0.77
+Design and arts,1702,Graphic and motion design (34%),"Sellers, visitors and cashiers (21%)",Office and admin (7%),62.6,34.5,0.57
+Agriculture,1663,Sales and marketing (professional) (24%),Finance and accounting (14%),"Sellers, visitors and cashiers (11%)",49.1,24.4,0.67
+Architecture,1659,Architecture and urban planning (36%),Office and admin (12%),Finance and accounting (9%),57.1,36.2,0.6
+Innovation and VC,1494,Software development (9%),Sales and marketing (professional) (8%),Business analysis and strategy (8%),24.4,9.0,0.82
+Real estate,1127,Sales and marketing (professional) (33%),"Sellers, visitors and cashiers (30%)",Office and admin (13%),76.4,33.4,0.49
+Accountancy,993,Finance and accounting (64%),Office and admin (13%),"Sellers, visitors and cashiers (4%)",81.3,64.0,0.37
+Sports / Entertainment,956,Office and admin (13%),Labour and service staff (13%),"Sellers, visitors and cashiers (9%)",34.3,12.9,0.76
+Charity / Non-Profit / NGO,859,Office and admin (13%),Finance and accounting (9%),Psychology and social sciences (8%),30.4,13.2,0.78
+Law and Legal,783,Office and admin (24%),Legal (21%),Sales and marketing (professional) (15%),60.5,24.3,0.57
+Airline / Aviation,562,Finance and accounting (14%),Mechanical engineering (9%),Office and admin (7%),29.7,13.9,0.76
+Hair Saloons / Beauty Clinic,518,Office and admin (14%),Digital marketing and SEO (10%),Nurses and medical assistants (8%),31.5,37.1,0.54
+Event Services,449,"Sellers, visitors and cashiers (23%)",Office and admin (18%),Sales and marketing (professional) (13%),53.7,23.2,0.63
+Games and Entertainment,389,"Sellers, visitors and cashiers (19%)",Software development (7%),Teaching (7%),33.7,18.8,0.74
+Government Sector,226,Finance and accounting (15%),"Network, DevOps and IT support (12%)",Office and admin (8%),35.0,15.0,0.77
+Translation,163,Translation and content (47%),Office and admin (38%),Customer support (4%),89.0,46.6,0.33
+Shipping,116,Finance and accounting (20%),Logistics and warehouse (19%),Sales and marketing (professional) (14%),52.6,19.8,0.56
