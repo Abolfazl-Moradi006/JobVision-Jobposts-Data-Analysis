@@ -30,3 +30,4 @@
 - [Shirkavand] add shared chart style and labels (`src/chart_style.py`, `src/labels.py`, `src/titles.py`), redraw charts in notebooks 01, 03 and 04, add business conclusions to 00, 02, 02b and 03
 - [Shirkavand] add the Persian management report in `reports/`: web page, full PDF, 13-page PDF and the build script
 - [Shirkavand] update the README: team, run order, main findings, outside data sources
+- [Shirkavand] link the team names to LinkedIn in the reports and README, add the speaking guide for the 15-minute presentation

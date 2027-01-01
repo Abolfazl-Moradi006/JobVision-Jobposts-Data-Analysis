@@ -13,15 +13,15 @@ The analysis has four parts:
 | C | Salary modeling and what drives pay |
 | D | Clustering job titles and employers |
 
-Final deliverables: a management report in Persian ([web page](reports/index.html), [PDF](reports/management_report.pdf)), a 13-page version of it ([PDF](reports/management_report_short.pdf)), a 15-minute presentation (PDF), and this repository.
+Final deliverables: a management report in Persian ([web page](reports/index.html), [PDF](reports/management_report.pdf)), a 13-page version of it ([PDF](reports/management_report_short.pdf)), a 15-minute presentation ([speaking guide](presentation/presentation_guide.pdf)), and this repository.
 
 ### Team
 
 | Member | GitHub | LinkedIn |
 |---|---|---|
 | Amirreza Shirkavand (امیررضا شیرکوند) | [ShirkavandDev](https://github.com/ShirkavandDev) | [shirkavnd](https://www.linkedin.com/in/shirkavnd/) |
-| Abolfazl Moradi (ابوالفضل مرادی) | [Abolfazl-Moradi006](https://github.com/Abolfazl-Moradi006) | |
-| Ashkan Minaeipour (اشکان مینایی‌پور) | [Amirsalar1o](https://github.com/Amirsalar1o) | |
+| Abolfazl Moradi (ابوالفضل مرادی) | [Abolfazl-Moradi006](https://github.com/Abolfazl-Moradi006) | [abolfazl-moradi006](https://www.linkedin.com/in/abolfazl-moradi006) |
+| Ashkan Minaeipour (اشکان مینایی‌پور) | [Amirsalar1o](https://github.com/Amirsalar1o) | [ashkan-minaiepour07](https://www.linkedin.com/in/ashkan-minaiepour07) |
 
 This is the project of the course "Data Analysis with Python", held by the Daghigheh school of data processing and analysis (مدرسهٔ پردازش و تحلیل داده دقیقه) and Sharif University of Technology.
 
@@ -54,7 +54,7 @@ JobVision-Jobposts-Data-Analysis/
 │   └── tables/
 ├── docs/                   # data dictionary and project notes
 ├── reports/                # full and short management report (web page and PDF), and the script that builds them
-└── presentation/
+└── presentation/           # speaking guide for the 15-minute presentation (Persian, PDF)
 ```
 
 ## 4. Environment setup

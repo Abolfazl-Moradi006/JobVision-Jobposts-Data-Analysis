@@ -22,6 +22,7 @@ a:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px soli
 .cover .lead { font-size: 21px; margin-block: 20px 56px; max-inline-size: 38em; text-wrap: balance; }
 .cover dl { display: flex; flex-wrap: wrap; gap: 16px 64px; margin: 0; padding-block-start: 24px; border-block-start: 1px solid #ffffff59; }
 .cover dt { font-size: 15px; } .cover dd { margin: 0; font-weight: 600; }
+.cover .names a { color: inherit; text-decoration: underline; text-decoration-color: #ffffff8c; }
 .cover .indep { margin: 28px 0 0; font-size: 15px; }
 
 .orgs { display: flex; flex-wrap: wrap; gap: 14px 40px; margin-block-end: 48px; } .orgs > p { flex-basis: 100%; margin: 0; font-size: 15px; }
